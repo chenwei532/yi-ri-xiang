@@ -1,0 +1,30 @@
+{
+  "studio": "TANT A TEMPS DESIGN",
+  "brand": "一日向空间设计",
+  "founder": "Chen Wei",
+  "email": "studiochenwei@hotmail.com",
+  "projects": [
+    {
+      "slug": "room-for-light",
+      "category": "residential",
+      "title": {
+        "zh": "光的留白",
+        "en": "Room for light"
+      },
+      "location": "Xi'an",
+      "year": 2024,
+      "image": "https://static.wixstatic.com/media/dde4a2_e3ce80300fe44169952262a83ac01f22~mv2.jpg/v1/fill/w_2100,h_1103,al_c,q_90,enc_avif,quality_auto/dde4a2_e3ce80300fe44169952262a83ac01f22~mv2.jpg"
+    },
+    {
+      "slug": "the-gentle-pause",
+      "category": "commercial",
+      "title": {
+        "zh": "缓慢之间",
+        "en": "The gentle pause"
+      },
+      "location": "Paris",
+      "year": 2023,
+      "image": "https://static.wixstatic.com/media/dde4a2_3e60c9885bdd4406b4c1f666d6c0e813~mv2.jpg/v1/fill/w_2502,h_1314,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/dde4a2_3e60c9885bdd4406b4c1f666d6c0e813~mv2.jpg"
+    }
+  ]
+}
