@@ -70,7 +70,7 @@
 /* Bilingual project names and the supplied studio logo */
 .brand img{width:124px;height:72px}
 .bottom .brand img{width:124px;height:72px}
-.bilingual-title-en{display:inline-block;margin-left:.55em;font-size:.333em;font-weight:400;letter-spacing:0;line-height:1.4;vertical-align:baseline;white-space:nowrap;color:var(--muted)}
+.bilingual-title-en{display:inline-block;margin-left:.55em;font-size:.666em;font-weight:400;letter-spacing:0;line-height:1.4;vertical-align:baseline;white-space:nowrap;color:var(--muted)}.bilingual-title-en::before{content:"|";display:inline-block;margin-right:.55em;color:var(--muted);font-weight:300}.route-kicker .bilingual-title-en{display:none}
 @media(max-width:750px){.brand img,.bottom .brand img{width:92px;height:54px}}
 .brand img{width:148px;height:auto;max-height:72px;object-fit:contain;object-position:left center;mix-blend-mode:multiply}
 .bottom .brand img{width:148px;height:auto;max-height:72px;mix-blend-mode:normal}
