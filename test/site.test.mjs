@@ -8,6 +8,7 @@ const js = await readFile("script.js", "utf8");
 const home = JSON.parse(await readFile("content/home.json", "utf8"));
 const directory = JSON.parse(await readFile("content/projects.json", "utf8"));
 const products = JSON.parse(await readFile("content/products.json", "utf8"));
+const about = JSON.parse(await readFile("content/about.json", "utf8"));
 
 test("navigation includes the requested Chinese and English sections", () => {
   for (const key of ["projects", "residential", "commercial", "products", "furniture", "objects", "about", "contact"]) {
@@ -60,8 +61,20 @@ test("furniture and LOTUS each have a category and individual detail route", () 
 
 test("contact details use the requested email and Instagram account", () => {
   assert.equal(home.email, "chenwei532@hotmail.com");
+  assert.equal(home.xiaohongshu, "https://xhslink.com/o/88UOxWzTkpq");
   assert.ok(html.includes("mailto:chenwei532@hotmail.com"));
   assert.ok(html.includes("https://www.instagram.com/chenweiiiiiiiiiii/?hl=fr"));
+  assert.ok(html.includes("class=\"xhs-link\""));
+});
+
+test("about page uses the supplied bilingual profile and portrait", async () => {
+  assert.equal(about.name.zh, "陈伟");
+  assert.ok(about.bio.zh.includes("米兰国际家具展"));
+  assert.ok(about.recognition.some(item => item.en === "2026 Dezeen Awards"));
+  assert.ok(css.includes(".about-detail-page"));
+  assert.ok(js.includes("function aboutPage()"));
+  assert.ok(js.includes('if (root === "about")'));
+  await access("assets/about/chen-wei.jpg");
 });
 
 test("responsive navigation and project layouts are included", () => {
@@ -78,6 +91,8 @@ test("production build includes project content and custom domain", async () => 
   await access("dist/content/products.json");
   await access("dist/assets/products/lotus/lotus-17.jpg");
   await access("dist/assets/home/nongfengzhai-hero.jpg");
+  await access("dist/content/about.json");
+  await access("dist/assets/about/chen-wei.jpg");
   assert.ok(html.includes("hero-home"));
   assert.ok(html.includes("/assets/home/nongfengzhai-hero.jpg"));
   assert.equal(JSON.parse(await readFile("dist/content/projects.json", "utf8")).projects.length, 7);

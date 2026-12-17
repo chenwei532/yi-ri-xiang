@@ -29,6 +29,7 @@ export default defineConfig({
           { type: "string", name: "brand", label: "中文品牌名" },
           { type: "string", name: "founder", label: "设计师" },
           { type: "string", name: "email", label: "联系邮箱" },
+          { type: "string", name: "xiaohongshu", label: "小红书链接" },
           {
             type: "object", name: "projects", label: "首页精选项目", list: true,
             fields: [
@@ -40,6 +41,28 @@ export default defineConfig({
               { type: "string", name: "image", label: "项目图片 URL" }
             ]
           }
+        ]
+      },
+      {
+        name: "about",
+        label: "关于我们",
+        path: "content",
+        format: "json",
+        match: { include: "about" },
+        fields: [
+          localizedText("name", "设计师姓名"),
+          localizedText("role", "身份"),
+          localizedText("bio", "个人简介"),
+          localizedText("practice", "设计方向"),
+          { type: "object", name: "publications", label: "刊物报道", list: true, fields: [
+            { type: "string", name: "zh", label: "中文" },
+            { type: "string", name: "en", label: "English" }
+          ] },
+          { type: "object", name: "recognition", label: "奖项与荣誉", list: true, fields: [
+            { type: "string", name: "zh", label: "中文" },
+            { type: "string", name: "en", label: "English" }
+          ] },
+          { type: "string", name: "portrait", label: "肖像照片" }
         ]
       },
       {

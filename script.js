@@ -1,13 +1,13 @@
 const copy = {
   en: {
     projects: "Projects", residential: "Residential", commercial: "Commercial", products: "Objects", furniture: "Furniture", objects: "Objects", about: "About", contact: "Contact",
-    kicker: "SPACE · OBJECTS · EVERYDAY", headline: "A slower way to live.", explore: "Discover our work　↗", intro: "We begin with space, and the relationship between light, material and people. Between China and France, we shape places that feel quiet, honest and made to last.", meet: "Meet the studio　↗", selected: "SELECTED WORK / 2021—2026", projectTitle: "Spaces shaped around life.", homeTitle: "Red House", cafeTitle: "Laibei 1087", approach: "OUR APPROACH", quote: "Less noise, more time.<br>Materials as they are; space free to breathe.", productTitle: "Made for everyday rituals.", chair: "Take a seat. Stay awhile.", poem: "Small poems for home", aboutTitle: "Between two cultures,<br>finding a shared everyday.", aboutCopy: "Founded by designer Chen Wei, TANT A TEMPS works between Paris and Xi'an. We believe design need not be loud. Through light, touch and proportion, it responds to the way people really live.", sayHi: "Tell us what you imagine　↗", contactTitle: "Let's begin a<br>new everyday.", back: "BACK TO TOP ↑",
+    kicker: "SPACE · OBJECTS · EVERYDAY", headline: "A slower way to live.", explore: "Discover our work　↗", intro: "We begin with space, and the relationship between light, material and people. Between China and France, we shape places that feel quiet, honest and made to last.", meet: "Meet the studio　↗", selected: "SELECTED WORK / 2021—2026", projectTitle: "Spaces shaped around life.", homeTitle: "Red House", cafeTitle: "Laibei 1087", approach: "OUR APPROACH", quote: "Less noise, more time.<br>Materials as they are; space free to breathe.", productTitle: "Made for everyday rituals.", chair: "Take a seat. Stay awhile.", poem: "Small poems for home", aboutTitle: "Between two cultures,<br>finding a shared everyday.", aboutCopy: "Founded by designer Chen Wei, TANT A TEMPS works between Paris and Xi'an. We believe design need not be loud. Through light, touch and proportion, it responds to the way people really live.", sayHi: "Tell us what you imagine　↗", aboutPageKicker: "THE FOUNDER", aboutBiography: "PROFILE", aboutPublications: "FEATURED IN", aboutRecognition: "AWARDS & RECOGNITION", backHome: "Back to home ↗", xiaohongshu: "Xiaohongshu", contactTitle: "Let's begin a<br>new everyday.", back: "BACK TO TOP ↑",
     categoryIntro: { residential: "Homes shaped around the people who live in them.", commercial: "Spaces for gathering, culture and everyday exchange.", furniture: "Furniture and objects shaped by material, form and daily use.", objects: "Small objects that bring warmth and character to everyday rituals." },
     categoryNote: "Selected projects", backProjects: "All projects", viewProject: "View project ↗", project: "Project", area: "Program", year: "Year", location: "Location", credits: "Project credits", productYear: "Year", previous: "Back to", notFound: "This project could not be found."
   },
   zh: {
     projects: "项目", residential: "家装", commercial: "商业", products: "产品", furniture: "家具", objects: "饰品", about: "关于我们", contact: "联系方式",
-    kicker: "空间 · 家具 · 日常", headline: "让时间，住进空间。", explore: "探索作品　↗", intro: "我们以空间为起点，观察光、材料与人的关系。在中国与法国之间，为生活创造安静、真诚而长久的场所。", meet: "认识一日向　↗", selected: "精选作品 / 2021—2026", projectTitle: "空间，因生活而成形。", homeTitle: "红屋", cafeTitle: "来碑 1087", approach: "一种设计态度", quote: "少一点喧哗，多一点时间。<br>让材料如其所是，让空间自在呼吸。", productTitle: "触手可及的日常。", chair: "坐下来，慢一些", poem: "日常里的小诗", aboutTitle: "在两种文化之间，<br>寻找共通的日常。", aboutCopy: "一日向空间设计由设计师陈伟创立，工作往来于巴黎与西安。我们相信，好的设计不必喧哗；它在光线、触感与尺度之间，回应每个人真实的生活。", sayHi: "聊聊你的想法　↗", contactTitle: "一起开始一段<br>新的日常。", back: "回到顶部 ↑",
+    kicker: "空间 · 家具 · 日常", headline: "让时间，住进空间。", explore: "探索作品　↗", intro: "我们以空间为起点，观察光、材料与人的关系。在中国与法国之间，为生活创造安静、真诚而长久的场所。", meet: "认识一日向　↗", selected: "精选作品 / 2021—2026", projectTitle: "空间，因生活而成形。", homeTitle: "红屋", cafeTitle: "来碑 1087", approach: "一种设计态度", quote: "少一点喧哗，多一点时间。<br>让材料如其所是，让空间自在呼吸。", productTitle: "触手可及的日常。", chair: "坐下来，慢一些", poem: "日常里的小诗", aboutTitle: "在两种文化之间，<br>寻找共通的日常。", aboutCopy: "一日向空间设计由设计师陈伟创立，工作往来于巴黎与西安。我们相信，好的设计不必喧哗；它在光线、触感与尺度之间，回应每个人真实的生活。", sayHi: "聊聊你的想法　↗", aboutPageKicker: "创始人简介", aboutBiography: "个人简介", aboutPublications: "刊物报道", aboutRecognition: "奖项与荣誉", backHome: "返回首页 ↗", xiaohongshu: "小红书", contactTitle: "一起开始一段<br>新的日常。", back: "回到顶部 ↑",
     categoryIntro: { residential: "以居住者的生活为起点，设计每一处家的日常。", commercial: "为相遇、文化与日常交流创造空间。", furniture: "探索以材料、形态与日常使用为起点的家具作品。", objects: "以小件器物为日常增添温度与细节。" },
     categoryNote: "精选项目", backProjects: "全部项目", viewProject: "查看项目 ↗", project: "项目", area: "空间类型", year: "年份", location: "地点", credits: "项目团队", productYear: "年份", previous: "返回", notFound: "暂未找到这个项目。"
   }
@@ -16,6 +16,7 @@ const copy = {
 let lang = localStorage.getItem("tt-lang") || "zh";
 let projectList = [];
 let productList = [];
+let aboutProfile = null;
 const homeMain = document.querySelector("#top");
 const routeMain = document.querySelector("#projectRoute");
 
@@ -69,6 +70,13 @@ function productPage(category, id) {
   const year = item.year ? `<dl><div><dt>${copy[lang].productYear}</dt><dd>${escapeHTML(item.year)}</dd></div></dl>` : "";
   return `<article class="project-page product-page"><div class="route-kicker"><a href="#products">${copy[lang].products}</a><span>/</span><a href="#products/${category}">${copy[lang][category]}</a><span>/</span><span>${titleMarkup(item.title)}</span></div><div class="project-heading"><div><small>${escapeHTML(t(item.subtitle))}</small><h1>${titleMarkup(item.title)}</h1></div></div><div class="project-lead"><img src="${escapeHTML(item.images[0])}" alt="${escapeHTML(t(item.title))}" fetchpriority="high"><div class="project-summary"><p>${escapeHTML(t(item.description))}</p>${year}</div></div>${gallery ? `<div class="project-gallery">${gallery}</div>` : ""}<div class="project-footer"><div><small>${copy[lang][category]}</small></div><a class="route-back" href="#products/${category}">← ${copy[lang].previous} ${copy[lang][category]}</a></div></article>`;
 }
+function aboutPage() {
+  const profile = aboutProfile || {};
+  const portrait = profile.portrait || "/assets/about/chen-wei.jpg";
+  const publications = (profile.publications || []).map(item => `<li>${escapeHTML(t(item))}</li>`).join("");
+  const recognition = (profile.recognition || []).map(item => `<li>${escapeHTML(t(item))}</li>`).join("");
+  return `<article class="about-detail-page"><div class="route-kicker"><a href="#top">${copy[lang].backHome}</a><span>/</span><span>${copy[lang].about}</span></div><div class="about-profile"><figure><img src="${escapeHTML(portrait)}" alt="${escapeHTML(lang === "zh" ? "设计师陈伟" : "Designer Wei Chen")}" fetchpriority="high"></figure><div class="about-profile-copy"><small>${copy[lang].aboutPageKicker}</small><h1>${titleMarkup(profile.name || { zh: "陈伟", en: "Wei Chen" })}</h1><p class="about-role">${escapeHTML(t(profile.role))}</p><p class="about-bio">${escapeHTML(t(profile.bio))}</p><p class="about-bio">${escapeHTML(t(profile.practice))}</p><a class="about-contact-link" href="#contact">${copy[lang].sayHi}</a></div></div><div class="about-details-grid"><section><small>${copy[lang].aboutPublications}</small><ul>${publications}</ul></section><section><small>${copy[lang].aboutRecognition}</small><ul>${recognition}</ul></section></div></article>`;
+}
 function projectPage(category, id) {
   const item = projectList.find(project => project.id === id && project.category === category);
   if (!item) return `<section class="directory-page"><a class="route-back" href="#projects/${category}">${copy[lang][category]}</a><p>${copy[lang].notFound}</p></section>`;
@@ -79,6 +87,14 @@ function projectPage(category, id) {
 function renderRoute() {
   const [root, category, ...tail] = decodeURIComponent(location.hash.slice(1)).split("/");
   const id = tail.join("/");
+  if (root === "about") {
+    routeMain.innerHTML = aboutPage();
+    homeMain.hidden = true;
+    routeMain.hidden = false;
+    document.title = `${copy[lang].about} — TANT A TEMPS DESIGN`;
+    window.scrollTo(0, 0);
+    return;
+  }
   if (root === "products" && ["furniture", "objects"].includes(category)) {
     routeMain.innerHTML = id ? productPage(category, id) : productCategoryPage(category);
     homeMain.hidden = true;
@@ -135,4 +151,10 @@ fetch("/content/home.json?v=products-bilingual-20261218").then(response => respo
     link.href = `mailto:${data.email}`;
     link.textContent = `${data.email}　↗`;
   }
+  if (data.xiaohongshu) document.querySelector(".xhs-link")?.setAttribute("href", data.xiaohongshu);
+}).catch(() => {});
+
+fetch("/content/about.json?v=about-profile-20261220").then(response => response.json()).then(data => {
+  aboutProfile = data;
+  if (location.hash === "#about") renderRoute();
 }).catch(() => {});

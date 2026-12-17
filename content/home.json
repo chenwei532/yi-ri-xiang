@@ -3,12 +3,13 @@
   "brand": "一日向空间设计",
   "founder": "Chen Wei",
   "email": "chenwei532@hotmail.com",
+  "xiaohongshu": "https://xhslink.com/o/88UOxWzTkpq",
   "projects": [
     {
         "slug": "la-maison-rouge",
       "category": "residential",
       "title": {
-          "zh": "红色之家",
+          "zh": "红屋",
           "en": "La Maison Rouge"
       },
       "location": "Xi'an",

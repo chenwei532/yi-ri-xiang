@@ -1,0 +1,47 @@
+{
+  "name": {
+    "zh": "陈伟",
+    "en": "Wei Chen"
+  },
+  "role": {
+    "zh": "一日向空间设计创始人 / 设计师",
+    "en": "Founder and designer of TANT A TEMPS DESIGN"
+  },
+  "bio": {
+    "zh": "一日向空间设计创始人，兼具室内与家具设计背景，留法深耕设计领域。家具作品入选米兰国际家具展，多项项目刊登于《安邸 AD》、人民日报海外版等刊物。",
+    "en": "Founder of TANT A TEMPS DESIGN, Chen Wei brings a background in interior and furniture design. After further design studies in France, he continued to develop his practice across disciplines. His furniture has been selected for Salone del Mobile.Milano, and his projects have appeared in AD Architectural Digest and the People's Daily Overseas Edition."
+  },
+  "practice": {
+    "zh": "他扎根西安，在地文化空间创作中兼顾国际视野与东方文脉。",
+    "en": "Based in Xi'an, he creates spaces rooted in local culture, balancing an international perspective with Eastern heritage."
+  },
+  "publications": [
+    {
+      "zh": "《安邸 AD》",
+      "en": "AD Architectural Digest"
+    },
+    {
+      "zh": "人民日报海外版",
+      "en": "People's Daily Overseas Edition"
+    }
+  ],
+  "recognition": [
+    {
+      "zh": "德国 iF 设计奖",
+      "en": "German iF Design Award"
+    },
+    {
+      "zh": "2026 Dezeen 设计大奖",
+      "en": "2026 Dezeen Awards"
+    },
+    {
+      "zh": "AD100 Young",
+      "en": "AD100 Young"
+    },
+    {
+      "zh": "2026 家具廊 A-List 年度新星",
+      "en": "2026 Gallery A-List Rising Star"
+    }
+  ],
+  "portrait": "/assets/about/chen-wei.jpg"
+}
