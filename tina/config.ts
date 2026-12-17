@@ -1,1 +1,72 @@
-import{defineConfig}from"tinacms";export default defineConfig({branch:process.env.GITHUB_BRANCH||"main",clientId:process.env.TINA_PUBLIC_CLIENT_ID,token:process.env.TINA_TOKEN,build:{outputFolder:"admin",publicFolder:"public"},media:{tina:{mediaRoot:"images",publicFolder:"public"}},schema:{collections:[{name:"home",label:"首页内容",path:"content",format:"json",match:{include:"home"},fields:[{type:"string",name:"studio",label:"工作室名称"},{type:"string",name:"brand",label:"中文品牌名"},{type:"string",name:"founder",label:"设计师"},{type:"string",name:"email",label:"联系邮箱"},{type:"object",name:"projects",label:"精选项目",list:true,fields:[{type:"string",name:"slug",label:"标识"},{type:"string",name:"category",label:"分类"},{type:"object",name:"title",label:"项目名称",fields:[{type:"string",name:"zh",label:"中文"},{type:"string",name:"en",label:"English"}]},{type:"string",name:"location",label:"地点"},{type:"number",name:"year",label:"年份"},{type:"image",name:"image",label:"项目图片"}]}]}]}});
+import { defineConfig } from "tinacms";
+
+const localizedText = (name: string, label: string) => ({
+  type: "object" as const,
+  name,
+  label,
+  fields: [
+    { type: "string" as const, name: "zh", label: "中文" },
+    { type: "string" as const, name: "en", label: "English" }
+  ]
+});
+
+export default defineConfig({
+  branch: process.env.GITHUB_BRANCH || "main",
+  clientId: process.env.TINA_PUBLIC_CLIENT_ID,
+  token: process.env.TINA_TOKEN,
+  build: { outputFolder: "admin", publicFolder: "public" },
+  media: { tina: { mediaRoot: "images", publicFolder: "public" } },
+  schema: {
+    collections: [
+      {
+        name: "home",
+        label: "首页内容",
+        path: "content",
+        format: "json",
+        match: { include: "home" },
+        fields: [
+          { type: "string", name: "studio", label: "工作室名称" },
+          { type: "string", name: "brand", label: "中文品牌名" },
+          { type: "string", name: "founder", label: "设计师" },
+          { type: "string", name: "email", label: "联系邮箱" },
+          {
+            type: "object", name: "projects", label: "首页精选项目", list: true,
+            fields: [
+              { type: "string", name: "slug", label: "项目标识" },
+              { type: "string", name: "category", label: "分类" },
+              localizedText("title", "项目名称"),
+              { type: "string", name: "location", label: "地点" },
+              { type: "number", name: "year", label: "年份" },
+              { type: "string", name: "image", label: "项目图片 URL" }
+            ]
+          }
+        ]
+      },
+      {
+        name: "projects",
+        label: "项目目录与详情",
+        path: "content",
+        format: "json",
+        match: { include: "projects" },
+        fields: [
+          {
+            type: "object", name: "projects", label: "项目", list: true,
+            fields: [
+              { type: "string", name: "id", label: "项目标识" },
+              { type: "string", name: "category", label: "分类（residential / commercial）" },
+              localizedText("title", "项目名称"),
+              localizedText("subtitle", "项目副标题"),
+              localizedText("location", "地点"),
+              { type: "string", name: "year", label: "年份" },
+              localizedText("area", "面积或场地"),
+              localizedText("description", "项目介绍"),
+              { type: "string", name: "credits", label: "项目团队（每行一项）", list: true },
+              { type: "string", name: "source", label: "Behance 原项目链接" },
+              { type: "string", name: "images", label: "Behance 图片 URL", list: true }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+});

@@ -1,2 +1,103 @@
-const copy={en:{projects:"Projects",residential:"Residential",commercial:"Commercial",products:"Objects",furniture:"Furniture",objects:"Objects",about:"About",contact:"Contact",kicker:"SPACE · OBJECTS · EVERYDAY",headline:"A slower way to live.",explore:"Discover our work　↗",intro:"We begin with space, and the relationship between light, material and people. Between China and France, we shape places that feel quiet, honest and made to last.",meet:"Meet the studio　↗",selected:"SELECTED WORK / 2021—2025",projectTitle:"Spaces shaped around life.",homeTitle:"Room for light",cafeTitle:"The gentle pause",approach:"OUR APPROACH",quote:"Less noise, more time.<br>Materials as they are; space free to breathe.",productTitle:"Made for everyday rituals.",chair:"Take a seat. Stay awhile.",poem:"Small poems for home",aboutTitle:"Between two cultures,<br>finding a shared everyday.",aboutCopy:"Founded by designer Chen Wei, TANT A TEMPS works between Paris and Xi'an. We believe design need not be loud. Through light, touch and proportion, it responds to the way people really live.",sayHi:"Tell us what you imagine　↗",contactTitle:"Let's begin a<br>new everyday.",back:"BACK TO TOP ↑"},zh:{}};const zh={projects:"项目",residential:"住宅空间",commercial:"商业空间",products:"产品",furniture:"家具",objects:"饰品",about:"关于我们",contact:"联系方式",kicker:"空间 · 家具 · 日常",headline:"让时间，住进空间。",explore:"探索作品　↗",intro:"我们以空间为起点，观察光、材料与人的关系。在中国与法国之间，为生活创造安静、真诚而长久的场所。",meet:"认识一日向　↗",selected:"精选作品 / 2021—2025",projectTitle:"空间，因生活而成形。",homeTitle:"光的留白",cafeTitle:"缓慢之间",approach:"一种设计态度",quote:"少一点喧哗，多一点时间。<br>让材料如其所是，让空间自在呼吸。",productTitle:"触手可及的日常。",chair:"坐下来，慢一些",poem:"日常里的小诗",aboutTitle:"在两种文化之间，<br>寻找共通的日常。",aboutCopy:"一日向空间设计由设计师陈伟创立，工作往来于巴黎与西安。我们相信，好的设计不必喧哗；它在光线、触感与尺度之间，回应每个人真实的生活。",sayHi:"聊聊你的想法　↗",contactTitle:"一起开始一段<br>新的日常。",back:"回到顶部 ↑"};let lang=localStorage.getItem("tt-lang")||"zh";function setLang(){document.documentElement.lang=lang==="zh"?"zh-CN":"en";document.querySelectorAll("[data-t]").forEach(e=>e.innerHTML=(lang==="zh"?zh:copy.en)[e.dataset.t]||e.textContent);document.querySelector("#lang").innerHTML=lang==="zh"?"文 <small>EN</small>":"文 <small>中</small>"}document.querySelector("#lang").onclick=()=>{lang=lang==="zh"?"en":"zh";localStorage.setItem("tt-lang",lang);setLang()};document.querySelector("#hamb").onclick=()=>document.body.classList.toggle("menu");document.querySelectorAll("#mobile a").forEach(a=>a.onclick=()=>document.body.classList.remove("menu"));setLang();
-fetch("/content/home.json").then(r=>r.json()).then(data=>{document.querySelectorAll(".work").forEach((card,i)=>{const item=data.projects?.[i];if(!item)return;const title=item.title?.[document.documentElement.lang.startsWith("zh")?"zh":"en"];if(title)card.querySelector("h3").textContent=title;if(item.image)card.querySelector("img").src=item.image;});if(data.email)document.querySelector(".email").href="mailto:"+data.email;window.ttHome=data;document.querySelector("#lang").addEventListener("click",()=>setTimeout(()=>document.querySelectorAll(".work").forEach((card,i)=>{const item=window.ttHome.projects?.[i];const title=item?.title?.[document.documentElement.lang.startsWith("zh")?"zh":"en"];if(title)card.querySelector("h3").textContent=title}),0));}).catch(()=>{});
+const copy = {
+  en: {
+    projects: "Projects", residential: "Residential", commercial: "Commercial", products: "Objects", furniture: "Furniture", objects: "Objects", about: "About", contact: "Contact",
+    kicker: "SPACE · OBJECTS · EVERYDAY", headline: "A slower way to live.", explore: "Discover our work　↗", intro: "We begin with space, and the relationship between light, material and people. Between China and France, we shape places that feel quiet, honest and made to last.", meet: "Meet the studio　↗", selected: "SELECTED WORK / 2021—2026", projectTitle: "Spaces shaped around life.", homeTitle: "La Maison Rouge", cafeTitle: "Laibei 1087", approach: "OUR APPROACH", quote: "Less noise, more time.<br>Materials as they are; space free to breathe.", productTitle: "Made for everyday rituals.", chair: "Take a seat. Stay awhile.", poem: "Small poems for home", aboutTitle: "Between two cultures,<br>finding a shared everyday.", aboutCopy: "Founded by designer Chen Wei, TANT A TEMPS works between Paris and Xi'an. We believe design need not be loud. Through light, touch and proportion, it responds to the way people really live.", sayHi: "Tell us what you imagine　↗", contactTitle: "Let's begin a<br>new everyday.", back: "BACK TO TOP ↑",
+    categoryIntro: { residential: "Homes shaped around the people who live in them.", commercial: "Spaces for gathering, culture and everyday exchange." },
+    categoryNote: "Selected projects", backProjects: "All projects", viewProject: "View project ↗", project: "Project", area: "Program", year: "Year", location: "Location", credits: "Project credits", source: "View original on Behance ↗", previous: "Back to", notFound: "This project could not be found."
+  },
+  zh: {
+    projects: "项目", residential: "家装", commercial: "商业", products: "产品", furniture: "家具", objects: "饰品", about: "关于我们", contact: "联系方式",
+    kicker: "空间 · 家具 · 日常", headline: "让时间，住进空间。", explore: "探索作品　↗", intro: "我们以空间为起点，观察光、材料与人的关系。在中国与法国之间，为生活创造安静、真诚而长久的场所。", meet: "认识一日向　↗", selected: "精选作品 / 2021—2026", projectTitle: "空间，因生活而成形。", homeTitle: "红色之家", cafeTitle: "来碑 1087", approach: "一种设计态度", quote: "少一点喧哗，多一点时间。<br>让材料如其所是，让空间自在呼吸。", productTitle: "触手可及的日常。", chair: "坐下来，慢一些", poem: "日常里的小诗", aboutTitle: "在两种文化之间，<br>寻找共通的日常。", aboutCopy: "一日向空间设计由设计师陈伟创立，工作往来于巴黎与西安。我们相信，好的设计不必喧哗；它在光线、触感与尺度之间，回应每个人真实的生活。", sayHi: "聊聊你的想法　↗", contactTitle: "一起开始一段<br>新的日常。", back: "回到顶部 ↑",
+    categoryIntro: { residential: "以居住者的生活为起点，设计每一处家的日常。", commercial: "为相遇、文化与日常交流创造空间。" },
+    categoryNote: "精选项目", backProjects: "全部项目", viewProject: "查看项目 ↗", project: "项目", area: "空间类型", year: "年份", location: "地点", credits: "项目团队", source: "在 Behance 查看原项目 ↗", previous: "返回", notFound: "暂未找到这个项目。"
+  }
+};
+
+let lang = localStorage.getItem("tt-lang") || "zh";
+let projectList = [];
+const homeMain = document.querySelector("#top");
+const routeMain = document.querySelector("#projectRoute");
+
+function t(value) { return typeof value === "string" ? value : (value?.[lang] || value?.zh || ""); }
+function escapeHTML(value = "") { return String(value).replace(/[&<>"']/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[ch]); }
+function setLang() {
+  document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+  document.querySelectorAll("[data-t]").forEach(el => { const value = copy[lang][el.dataset.t]; if (value) el.innerHTML = value; });
+  document.querySelector("#lang").innerHTML = lang === "zh" ? "文 <small>EN</small>" : "文 <small>中</small>";
+  if (projectList.length) renderHomeCards();
+}
+function projectURL(item) { return `#projects/${item.category}/${encodeURIComponent(item.id)}`; }
+function renderHomeCards() {
+  const features = [
+    ["#home", "residential", "homeTitle", "Residential"],
+    ["#cafe", "commercial", "cafeTitle", "Commercial"]
+  ];
+  for (const [selector, category, titleKey] of features) {
+    const item = projectList.find(project => project.category === category);
+    const card = document.querySelector(selector);
+    if (!item || !card) continue;
+    card.href = projectURL(item);
+    card.querySelector("img").src = item.images[0];
+    card.querySelector("img").alt = t(item.title);
+    card.querySelector("h3").textContent = t(item.title);
+    card.querySelector("small").textContent = copy[lang][category];
+    card.querySelector("label").textContent = `${t(item.location).toUpperCase()} · ${item.year}`;
+  }
+}
+function categoryPage(category) {
+  const items = projectList.filter(item => item.category === category);
+  if (!items.length) return `<section class="directory-page"><a class="route-back" href="#projects">${copy[lang].backProjects}</a><p>${copy[lang].notFound}</p></section>`;
+  const cards = items.map((item, index) => `<a class="directory-card ${index % 3 === 1 ? "directory-card-offset" : ""}" href="${projectURL(item)}"><img src="${escapeHTML(item.images[0])}" alt="${escapeHTML(t(item.title))}" loading="lazy"><div class="directory-card-meta"><small>${escapeHTML(t(item.subtitle))}</small><span>${escapeHTML(t(item.location))} · ${escapeHTML(item.year)}</span></div><h2>${escapeHTML(t(item.title))}</h2><span class="card-arrow">↗</span></a>`).join("");
+  return `<section class="directory-page"><div class="route-kicker"><a href="#projects">${copy[lang].projects}</a><span>/</span><span>${copy[lang][category]}</span></div><div class="directory-intro"><small>${copy[lang].categoryNote} / ${items.length.toString().padStart(2, "0")}</small><h1>${copy[lang][category]}</h1><p>${copy[lang].categoryIntro[category]}</p></div><div class="directory-grid">${cards}</div><a class="route-back route-back-bottom" href="#projects">← ${copy[lang].backProjects}</a></section>`;
+}
+function projectPage(category, id) {
+  const item = projectList.find(project => project.id === id && project.category === category);
+  if (!item) return `<section class="directory-page"><a class="route-back" href="#projects/${category}">${copy[lang][category]}</a><p>${copy[lang].notFound}</p></section>`;
+  const gallery = item.images.map((src, index) => `<figure class="detail-image ${index === 0 ? "detail-image-featured" : ""}"><img src="${escapeHTML(src)}" alt="${escapeHTML(t(item.title))} — ${index + 1}" loading="${index < 2 ? "eager" : "lazy"}"></figure>`).join("");
+  const credits = item.credits.map(credit => `<li>${escapeHTML(credit)}</li>`).join("");
+  return `<article class="project-page"><div class="route-kicker"><a href="#projects">${copy[lang].projects}</a><span>/</span><a href="#projects/${category}">${copy[lang][category]}</a><span>/</span><span>${escapeHTML(t(item.title))}</span></div><div class="project-heading"><div><small>${escapeHTML(t(item.subtitle))}</small><h1>${escapeHTML(t(item.title))}</h1></div><a class="source-link" href="${escapeHTML(item.source)}" target="_blank" rel="noopener">${copy[lang].source}</a></div><div class="project-lead"><img src="${escapeHTML(item.images[0])}" alt="${escapeHTML(t(item.title))}" fetchpriority="high"><div class="project-summary"><p>${escapeHTML(t(item.description))}</p><dl><div><dt>${copy[lang].location}</dt><dd>${escapeHTML(t(item.location))}</dd></div><div><dt>${copy[lang].year}</dt><dd>${escapeHTML(item.year || "—")}</dd></div><div><dt>${copy[lang].area}</dt><dd>${escapeHTML(t(item.area))}</dd></div></dl></div></div><div class="project-gallery">${gallery}</div><div class="project-footer"><div><small>${copy[lang].credits}</small><ul>${credits}</ul></div><a class="route-back" href="#projects/${category}">← ${copy[lang].previous} ${copy[lang][category]}</a></div></article>`;
+}
+function renderRoute() {
+  const [root, category, ...tail] = decodeURIComponent(location.hash.slice(1)).split("/");
+  if (root !== "projects" || !["residential", "commercial"].includes(category)) {
+    homeMain.hidden = false;
+    routeMain.hidden = true;
+    routeMain.innerHTML = "";
+    document.title = "一日向 — TANT A TEMPS DESIGN";
+    return;
+  }
+  const id = tail.join("/");
+  routeMain.innerHTML = id ? projectPage(category, id) : categoryPage(category);
+  homeMain.hidden = true;
+  routeMain.hidden = false;
+  document.title = id ? `${t(projectList.find(item => item.id === id)?.title)} — TANT A TEMPS DESIGN` : `${copy[lang][category]} — TANT A TEMPS DESIGN`;
+  window.scrollTo(0, 0);
+}
+
+document.querySelector("#lang").addEventListener("click", () => {
+  lang = lang === "zh" ? "en" : "zh";
+  localStorage.setItem("tt-lang", lang);
+  setLang();
+  renderRoute();
+});
+document.querySelector("#hamb").addEventListener("click", () => document.body.classList.toggle("menu"));
+document.querySelectorAll("#mobile a").forEach(link => link.addEventListener("click", () => document.body.classList.remove("menu")));
+window.addEventListener("hashchange", renderRoute);
+setLang();
+
+fetch("/content/projects.json").then(response => {
+  if (!response.ok) throw new Error("Project content unavailable");
+  return response.json();
+}).then(data => {
+  projectList = Array.isArray(data.projects) ? data.projects : [];
+  renderHomeCards();
+  renderRoute();
+}).catch(() => renderRoute());
+
+fetch("/content/home.json").then(response => response.json()).then(data => {
+  if (data.email) {
+    const link = document.querySelector(".email");
+    link.href = `mailto:${data.email}`;
+    link.textContent = `${data.email}　↗`;
+  }
+}).catch(() => {});
