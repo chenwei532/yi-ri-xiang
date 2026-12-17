@@ -23,7 +23,7 @@ test("Behance projects are assigned to the requested categories", () => {
   for (const project of directory.projects) {
     assert.ok(project.title.zh && project.title.en, `${project.id} has both titles`);
     assert.ok(project.description.zh && project.description.en, `${project.id} has bilingual detail copy`);
-    assert.ok(project.source.startsWith("https://www.behance.net/gallery/"), `${project.id} has a Behance source`);
+    assert.equal(Object.hasOwn(project, "source"), false, `${project.id} has no Behance source link`);
     assert.ok(project.images.length > 0, `${project.id} has images`);
     assert.ok(project.images.every(image => image.includes("behance.net/")), `${project.id} images point to Behance`);
   }
@@ -35,7 +35,7 @@ test("project detail routes render from the project directory", () => {
   assert.ok(js.includes("function projectPage(category, id)"));
   assert.ok(js.includes("function renderRoute()"));
   assert.ok(js.includes("#projects/${item.category}/${encodeURIComponent(item.id)}"));
-  assert.ok(js.includes("View original on Behance"));
+  assert.ok(!js.includes("item.source"));
 });
 
 test("contact details use the requested email and Instagram account", () => {
