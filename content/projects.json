@@ -3,17 +3,33 @@
     {
       "id": "laibei-1087",
       "category": "commercial",
-      "title": {"zh": "来碑 1087", "en": "Laibei 1087"},
-      "subtitle": {"zh": "碑林博物馆 · 文化复合空间", "en": "Stele Forest Museum · Cultural space"},
-      "location": {"zh": "中国 · 西安", "en": "Xi'an, China"},
+      "title": {
+        "zh": "来碑 1087",
+        "en": "Laibei 1087"
+      },
+      "subtitle": {
+        "zh": "碑林博物馆 · 文化复合空间",
+        "en": "Stele Forest Museum · Cultural space"
+      },
+      "location": {
+        "zh": "中国 · 西安",
+        "en": "Xi'an, China"
+      },
       "year": "2026",
-      "area": {"zh": "文化复合空间", "en": "Cultural venue"},
+      "area": {
+        "zh": "文化复合空间",
+        "en": "Cultural venue"
+      },
       "description": {
         "zh": "“来碑1087”坐落于西安碑林博物馆内，得名于碑林始建的北宋元祐二年（1087年）。项目由一日向空间设计主持，对一栋民国时期历史建筑进行保护性改造，打造集咖啡茶饮、拓印体验、文创展示与文化游学于一体的复合型文化空间。设计以“最小干预”为核心原则，完整保留老建筑原始风貌与历史痕迹，所有新增设施均采用可拆卸可分离的可逆式设计，实现古建保护、文化传播与现代生活体验的融合。",
         "en": "Located within Xi'an's Stele Forest Museum, Laibei 1087 takes its name from the year the museum was founded. TANT A TEMPS DESIGN led the conservation-minded renovation of a historic building, creating a shared place for coffee, rubbing workshops, cultural displays and learning. The design follows a minimum-intervention approach: the building's original character is preserved, while new elements remain detachable and reversible."
       },
-      "credits": ["Design · TANT A TEMPS DESIGN / 一日向空间设计", "Lead designer · Wei Chen / 陈伟", "Designer · Yiwen Xu / 徐艺文", "Photography · STUDIO TEN–Tan Xiao / 十摄影工作室–谭啸"],
-      "source": "https://www.behance.net/gallery/256360925/Stele-Forest-Museum-LAI-BEI-1087-1087",
+      "credits": [
+        "Design · TANT A TEMPS DESIGN / 一日向空间设计",
+        "Lead designer · Wei Chen / 陈伟",
+        "Designer · Yiwen Xu / 徐艺文",
+        "Photography · STUDIO TEN–Tan Xiao / 十摄影工作室–谭啸"
+      ],
       "images": [
         "https://mir-s3-cdn-cf.behance.net/project_modules/max_3840_webp/e2f8ce256360925.6aba779ac419e.jpg",
         "https://mir-s3-cdn-cf.behance.net/project_modules/fs_webp/0a64f0256360925.6aba79873da5d.jpg",
@@ -33,17 +49,33 @@
     {
       "id": "rubbing-shop",
       "category": "commercial",
-      "title": {"zh": "传习拓美", "en": "Rubbing Shop"},
-      "subtitle": {"zh": "碑林博物馆 · 非遗拓印传习空间", "en": "Stele Forest Museum · Rubbing workshop"},
-      "location": {"zh": "中国 · 西安", "en": "Xi'an, China"},
+      "title": {
+        "zh": "传习拓美",
+        "en": "Rubbing Shop"
+      },
+      "subtitle": {
+        "zh": "碑林博物馆 · 非遗拓印传习空间",
+        "en": "Stele Forest Museum · Rubbing workshop"
+      },
+      "location": {
+        "zh": "中国 · 西安",
+        "en": "Xi'an, China"
+      },
       "year": "2026",
-      "area": {"zh": "拓印传习空间", "en": "Rubbing workshop"},
+      "area": {
+        "zh": "拓印传习空间",
+        "en": "Rubbing workshop"
+      },
       "description": {
         "zh": "本项目位于西安碑林博物馆核心古建群内，由一座闲置砖混结构旧仓库改造而成，是碑林官方唯一非遗拓印技艺传习空间。设计以“轻介入、零浪费”为核心原则，通过镜像彩钢瓦屋顶与增设木色立柱，将工业结构转译为中式梁柱美学。项目100%回收利用原有照明系统，保留全部机电设备，以极低预算打造集拓印工坊、文创展示与咖啡休憩于一体的当代文化容器，让千年金石文化得以活态传承。",
         "en": "Set beside the historic buildings at Xi'an's Stele Forest Museum, this project adapts an unused brick-and-concrete warehouse into the museum's official space for traditional rubbing practice. A light-touch, zero-waste approach reinterprets the industrial structure through a mirrored metal roof and timber-toned columns. Existing lighting and building services are retained, making room for a rubbing workshop, cultural displays and a small place to rest."
       },
-      "credits": ["Design · TANT A TEMPS DESIGN / 一日向空间设计", "Lead designer · Wei Chen / 陈伟", "Designer · Yiwen Xu / 徐艺文", "Photography · STUDIO TEN–Tan Xiao / 十摄影工作室–谭啸"],
-      "source": "https://www.behance.net/gallery/256096311/Rubbing-Shop-",
+      "credits": [
+        "Design · TANT A TEMPS DESIGN / 一日向空间设计",
+        "Lead designer · Wei Chen / 陈伟",
+        "Designer · Yiwen Xu / 徐艺文",
+        "Photography · STUDIO TEN–Tan Xiao / 十摄影工作室–谭啸"
+      ],
       "images": [
         "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/063cdc256096311.6ab2baf9c933d.png",
         "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/6e5126256096311.6ab2bd9d4c9cb.png",
@@ -55,14 +87,34 @@
     {
       "id": "la-maison-rouge",
       "category": "residential",
-      "title": {"zh": "红色之家", "en": "La Maison Rouge"},
-      "subtitle": {"zh": "西安 · 私宅", "en": "Xi'an · Private residence"},
-      "location": {"zh": "中国 · 西安", "en": "Xi'an, China"},
+      "title": {
+        "zh": "红屋",
+        "en": "Red House"
+      },
+      "subtitle": {
+        "zh": "西安 · 私宅",
+        "en": "Xi'an · Private residence"
+      },
+      "location": {
+        "zh": "中国 · 西安",
+        "en": "Xi'an, China"
+      },
       "year": "2025",
-      "area": {"zh": "347㎡", "en": "347 m²"},
-      "description": {"zh": "347㎡｜西安｜2025.01", "en": "347 m² | Xi'an | January 2025"},
-      "credits": ["Design · TANT A TEMPS DESIGN / 一日向设计", "Lead designer · Wei Chen / 陈伟", "Styling · Judy / 朱隽", "Floral art · Zi Wang / 王紫", "Photography · STUDIO TEN–Tan Xiao / 十摄影工作室–谭啸"],
-      "source": "https://www.behance.net/gallery/229185269/LA-MAISON-ROUGE",
+      "area": {
+        "zh": "347㎡",
+        "en": "347 m²"
+      },
+      "description": {
+        "zh": "347㎡｜西安｜2025.01",
+        "en": "347 m² | Xi'an | January 2025"
+      },
+      "credits": [
+        "Design · TANT A TEMPS DESIGN / 一日向设计",
+        "Lead designer · Wei Chen / 陈伟",
+        "Styling · Judy / 朱隽",
+        "Floral art · Zi Wang / 王紫",
+        "Photography · STUDIO TEN–Tan Xiao / 十摄影工作室–谭啸"
+      ],
       "images": [
         "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/b724ba229185269.686030270cf64.jpg",
         "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/98504f229185269.686030270cae2.jpg",
@@ -86,17 +138,33 @@
     {
       "id": "cedrela-house-2024",
       "category": "residential",
-      "title": {"zh": "红椿宅", "en": "Cedrela House"},
-      "subtitle": {"zh": "新中式私宅 · 鹤舞长安", "en": "Neo-Chinese residence · Cranes over Chang'an"},
-      "location": {"zh": "中国 · 西安", "en": "Xi'an, China"},
+      "title": {
+        "zh": "红椿宅",
+        "en": "Cedrela House"
+      },
+      "subtitle": {
+        "zh": "新中式私宅 · 鹤舞长安",
+        "en": "Neo-Chinese residence · Cranes over Chang'an"
+      },
+      "location": {
+        "zh": "中国 · 西安",
+        "en": "Xi'an, China"
+      },
       "year": "2024",
-      "area": {"zh": "私宅", "en": "Private residence"},
+      "area": {
+        "zh": "私宅",
+        "en": "Private residence"
+      },
       "description": {
         "zh": "整体采用庭院式格局、游园式空间布局，借鉴中式园林移步换景、虚实相生的营造手法。设计以空间比例、线条轮廓与光影层次提炼东方意象，并以素白、雅灰和浅木色呈现克制而温润的新中式居所。",
         "en": "The residence follows a courtyard plan and a garden-like sequence, drawing on the Chinese garden tradition of shifting views and layered openness. Proportion, line and light carry the Eastern references, while a restrained palette of white, grey and pale timber gives the home a quiet warmth."
       },
-      "credits": ["Design · TANT A TEMPS DESIGN / 一日向空间设计", "Lead designer · Wei Chen / 陈伟", "Styling · Judy / 朱隽", "Photography · STUDIO TEN–Tan Xiao / 十摄影工作室–谭啸"],
-      "source": "https://www.behance.net/gallery/256095601/Cedrela-House-",
+      "credits": [
+        "Design · TANT A TEMPS DESIGN / 一日向空间设计",
+        "Lead designer · Wei Chen / 陈伟",
+        "Styling · Judy / 朱隽",
+        "Photography · STUDIO TEN–Tan Xiao / 十摄影工作室–谭啸"
+      ],
       "images": [
         "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/53def9256095601.6ab2b7ec9c5db.jpg",
         "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/c9e79a256095601.6ab2b7ec9d757.jpg",
@@ -109,17 +177,32 @@
     {
       "id": "pop-house",
       "category": "residential",
-      "title": {"zh": "波屋", "en": "Pop House"},
-      "subtitle": {"zh": "西安 · 私宅", "en": "Xi'an · Private residence"},
-      "location": {"zh": "中国 · 西安", "en": "Xi'an, China"},
+      "title": {
+        "zh": "波屋",
+        "en": "Pop House"
+      },
+      "subtitle": {
+        "zh": "西安 · 私宅",
+        "en": "Xi'an · Private residence"
+      },
+      "location": {
+        "zh": "中国 · 西安",
+        "en": "Xi'an, China"
+      },
       "year": "2026",
-      "area": {"zh": "私宅", "en": "Private residence"},
+      "area": {
+        "zh": "私宅",
+        "en": "Private residence"
+      },
       "description": {
         "zh": "空间视觉受到波普艺术启发。明亮的暖黄色沙发与高饱和几何地毯构成客厅焦点，回应年轻业主的活力个性；手工制作的欧式石膏线条，则以熟悉又新鲜的质感，为复古元素带来当代表达。",
         "en": "Inspired by Pop Art, the home pairs a vivid yellow sofa with a high-saturation geometric rug to reflect the young clients' energy. Handcrafted European-style plaster mouldings bring a familiar yet fresh character to the ceiling."
       },
-      "credits": ["Design · TANT A TEMPS DESIGN / 一日向空间设计", "Lead designer · Wei Chen / 陈伟", "Photography · STUDIO TEN–Tan Xiao / 十摄影工作室–谭啸"],
-      "source": "https://www.behance.net/gallery/256097561/Pop-House-",
+      "credits": [
+        "Design · TANT A TEMPS DESIGN / 一日向空间设计",
+        "Lead designer · Wei Chen / 陈伟",
+        "Photography · STUDIO TEN–Tan Xiao / 十摄影工作室–谭啸"
+      ],
       "images": [
         "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/68df48256097561.6ab2c161ec925.jpg",
         "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/e54c6f256097561.6ab2c161ee1f7.jpg",
@@ -132,17 +215,32 @@
     {
       "id": "qin-residence",
       "category": "residential",
-      "title": {"zh": "勤宅", "en": "Qin Residence"},
-      "subtitle": {"zh": "环形书廊 · 西安私宅", "en": "Circular library · Xi'an residence"},
-      "location": {"zh": "中国 · 西安", "en": "Xi'an, China"},
+      "title": {
+        "zh": "勤宅",
+        "en": "Qin Residence"
+      },
+      "subtitle": {
+        "zh": "环形书廊 · 西安私宅",
+        "en": "Circular library · Xi'an residence"
+      },
+      "location": {
+        "zh": "中国 · 西安",
+        "en": "Xi'an, China"
+      },
       "year": "2024",
-      "area": {"zh": "私宅", "en": "Private residence"},
+      "area": {
+        "zh": "私宅",
+        "en": "Private residence"
+      },
       "description": {
         "zh": "环形书廊成为空间的过渡枢纽，将客厅、书房与卧室自然串联，形成流畅而有层次的生活路径。公共区域开放舒展，书房与卧室则保有安静的私密感，让日常交流与独处休憩各得其所。",
         "en": "A circular book corridor acts as the home's connecting spine, linking living room, study and bedroom into a fluid sequence. Open shared areas sit alongside quieter private rooms, balancing everyday gathering with time for reading and rest."
       },
-      "credits": ["Design · TANT A TEMPS DESIGN / 一日向空间设计", "Lead designer · Wei Chen / 陈伟", "Photography · STUDIO TEN–Tan Xiao / 十摄影工作室–谭啸"],
-      "source": "https://www.behance.net/gallery/256099465/Qin-Residence-",
+      "credits": [
+        "Design · TANT A TEMPS DESIGN / 一日向空间设计",
+        "Lead designer · Wei Chen / 陈伟",
+        "Photography · STUDIO TEN–Tan Xiao / 十摄影工作室–谭啸"
+      ],
       "images": [
         "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/d43d61256099465.6ab2c9a90c077.jpg",
         "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/ad04d8256099465.6ab2c9a90ab76.jpg",
@@ -156,17 +254,33 @@
     {
       "id": "cedrela-house-archive",
       "category": "residential",
-      "title": {"zh": "红椿宅｜档案", "en": "Cedrela House · Archive"},
-      "subtitle": {"zh": "住宅项目 · Behance 档案", "en": "Residential project · Behance archive"},
-      "location": {"zh": "西安", "en": "Xi'an"},
-      "year": "2023",
-      "area": {"zh": "私宅", "en": "Private residence"},
-      "description": {
-        "zh": "Behance 原项目影像归档。",
-        "en": "Image archive from the original Behance project."
+      "title": {
+        "zh": "红椿宅",
+        "en": "Cedrela House"
       },
-      "credits": ["Design · TANT A TEMPS DESIGN / 一日向空间设计", "Lead designer · Wei CHEN / 陈伟", "Construction · XINKAI construction / 西安新凯建筑装饰有限公司", "Photography · STUDIO TEN–Tan Xiao / 十摄影工作室–谭啸"],
-      "source": "https://www.behance.net/gallery/187000967/Cedrela-House",
+      "subtitle": {
+        "zh": "住宅空间",
+        "en": "Residential space"
+      },
+      "location": {
+        "zh": "西安",
+        "en": "Xi'an"
+      },
+      "year": "2023",
+      "area": {
+        "zh": "私宅",
+        "en": "Private residence"
+      },
+      "description": {
+        "zh": "以温润木色与自然光线，呈现安静舒展的居住氛围。",
+        "en": "Warm timber tones and natural light shape a calm, open atmosphere for living."
+      },
+      "credits": [
+        "Design · TANT A TEMPS DESIGN / 一日向空间设计",
+        "Lead designer · Wei CHEN / 陈伟",
+        "Construction · XINKAI construction / 西安新凯建筑装饰有限公司",
+        "Photography · STUDIO TEN–Tan Xiao / 十摄影工作室–谭啸"
+      ],
       "images": [
         "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/6b632a187000967.65800ebce2f5f.jpg",
         "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/ec6d21187000967.65800eb9cb046.jpg",
