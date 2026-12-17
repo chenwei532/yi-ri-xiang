@@ -57,3 +57,12 @@
   .project-footer{display:block}
   .project-footer .route-back{margin-top:28px}
 }
+
+/* Studio mark and social link */
+.brand{display:flex;align-items:center;gap:0}
+.brand img{display:block;width:82px;height:48px;object-fit:contain}
+.bottom .brand img{width:82px;height:48px}
+.behance-link{display:inline-flex;align-items:center;gap:7px;vertical-align:middle}
+.behance-link svg{width:20px;height:14px;fill:currentColor}
+.behance-link:hover{color:#fff}
+@media(max-width:750px){.brand img,.bottom .brand img{width:68px;height:40px}}
