@@ -61,8 +61,28 @@ export default defineConfig({
               localizedText("area", "面积或场地"),
               localizedText("description", "项目介绍"),
               { type: "string", name: "credits", label: "项目团队（每行一项）", list: true },
-              { type: "string", name: "source", label: "Behance 原项目链接" },
               { type: "string", name: "images", label: "Behance 图片 URL", list: true }
+            ]
+          }
+        ]
+      },
+      {
+        name: "products",
+        label: "产品目录与详情",
+        path: "content",
+        format: "json",
+        match: { include: "products" },
+        fields: [
+          {
+            type: "object", name: "products", label: "家具与饰品", list: true,
+            fields: [
+              { type: "string", name: "id", label: "产品标识" },
+              { type: "string", name: "category", label: "分类（furniture / objects）" },
+              localizedText("title", "产品名称"),
+              localizedText("subtitle", "产品副标题"),
+              localizedText("description", "产品介绍"),
+              { type: "string", name: "year", label: "年份" },
+              { type: "string", name: "images", label: "图片 URL 或路径", list: true }
             ]
           }
         ]

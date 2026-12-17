@@ -66,3 +66,9 @@
 .behance-link svg{width:20px;height:14px;fill:currentColor}
 .behance-link:hover{color:#fff}
 @media(max-width:750px){.brand img,.bottom .brand img{width:68px;height:40px}}
+
+/* Bilingual project names and the supplied studio logo */
+.brand img{width:124px;height:72px}
+.bottom .brand img{width:124px;height:72px}
+.bilingual-title-en{display:inline-block;margin-left:.55em;font-size:.333em;font-weight:400;letter-spacing:0;line-height:1.4;vertical-align:baseline;white-space:nowrap;color:var(--muted)}
+@media(max-width:750px){.brand img,.bottom .brand img{width:92px;height:54px}}

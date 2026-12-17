@@ -1,0 +1,166 @@
+{
+  "products": [
+    {
+      "id": "table-miroir",
+      "category": "furniture",
+      "title": {"zh": "镜面收纳桌", "en": "Table Miroir Storage Table"},
+      "subtitle": {"zh": "收纳家具", "en": "Storage furniture"},
+      "description": {"zh": "以折面镜面构成桌体，让收纳家具成为空间中的雕塑。", "en": "Folded mirrored planes shape a storage table that reads as a sculptural object in the room."},
+      "year": "",
+      "images": ["https://static.wixstatic.com/media/dde4a2_bf3b4b40b4e24057bb0858cb448d562f~mv2.jpg"]
+    },
+    {
+      "id": "ting-lounge-chair",
+      "category": "furniture",
+      "title": {"zh": "TING休闲椅", "en": "TING Lounge Chair"},
+      "subtitle": {"zh": "座椅", "en": "Seating"},
+      "description": {"zh": "柔和的包覆感与轻盈的木质支撑，构成 TING 家具系列中的休闲座椅。", "en": "A softly upholstered seat and light timber supports define this lounge chair from the TING collection."},
+      "year": "2016",
+      "images": ["https://static.wixstatic.com/media/dde4a2_8c226f634a9e49d08452d5b80229b3ac~mv2.jpg"]
+    },
+    {
+      "id": "cascade-wine-display",
+      "category": "furniture",
+      "title": {"zh": "CASCADE酒架", "en": "CASCADE Wine Display"},
+      "subtitle": {"zh": "展示家具", "en": "Display furniture"},
+      "description": {"zh": "CASCADE 以轻透的层叠构造展示酒瓶与器物。", "en": "CASCADE uses a light, cascading structure to display bottles and objects."},
+      "year": "",
+      "images": ["https://static.wixstatic.com/media/dde4a2_54a50afca1b94242a48e9fa3bde0921f~mv2.jpg"]
+    },
+    {
+      "id": "ting-stool",
+      "category": "furniture",
+      "title": {"zh": "TING吧椅", "en": "TING Bar Stool"},
+      "subtitle": {"zh": "座椅", "en": "Seating"},
+      "description": {"zh": "椭圆形座面与三点支撑，为 TING 系列带来更高的坐姿。", "en": "An oval seat and three-point base bring a taller perch to the TING collection."},
+      "year": "2016",
+      "images": ["https://static.wixstatic.com/media/dde4a2_164507c13fe14aeb88150258d4007833~mv2_d_3091_4667_s_4_2.jpg"]
+    },
+    {
+      "id": "ting-maison",
+      "category": "furniture",
+      "title": {"zh": "TING居家系列", "en": "TING Maison Collection"},
+      "subtitle": {"zh": "家具系列", "en": "Furniture collection"},
+      "description": {"zh": "TING Maison 将座椅与居家场景结合，呈现家具在日常中的尺度。", "en": "TING Maison places its seating within a domestic setting, showing the collection at an everyday scale."},
+      "year": "2016",
+      "images": ["https://static.wixstatic.com/media/dde4a2_7373c818bfdc418db75268253240e486~mv2_d_1495_1658_s_2.png"]
+    },
+    {
+      "id": "living-room-set",
+      "category": "furniture",
+      "title": {"zh": "客厅家具组合", "en": "Living Room Furniture Set"},
+      "subtitle": {"zh": "居家家具", "en": "Home furniture"},
+      "description": {"zh": "座椅、茶几与边几在客厅中形成简洁而完整的组合。", "en": "Seating, a coffee table and side tables form a simple, complete living room arrangement."},
+      "year": "",
+      "images": ["https://static.wixstatic.com/media/dde4a2_515b623912f2468d991dfcd5c5d62a80~mv2.jpg"]
+    },
+    {
+      "id": "ting-h1d37",
+      "category": "furniture",
+      "title": {"zh": "TING H1D37沙发", "en": "TING H1D37 Sofa"},
+      "subtitle": {"zh": "座椅", "en": "Seating"},
+      "description": {"zh": "TING H1D37 以模块化座位和清晰的木质线条构成沙发系列。", "en": "The TING H1D37 sofa collection pairs modular seating with clean timber lines."},
+      "year": "2016",
+      "images": ["https://static.wixstatic.com/media/dde4a2_1e89e5be88474855ace7b6ed75e5525d~mv2_d_1495_1658_s_2.png"]
+    },
+    {
+      "id": "upholstered-stools",
+      "category": "furniture",
+      "title": {"zh": "双人软包脚凳", "en": "Pair of Upholstered Stools"},
+      "subtitle": {"zh": "软体家具", "en": "Upholstered furniture"},
+      "description": {"zh": "成对的低矮软凳，以简洁体量补充休憩与坐靠。", "en": "Two low upholstered stools provide flexible seating and a place to rest."},
+      "year": "",
+      "images": ["https://static.wixstatic.com/media/dde4a2_29cd5e59ab2e4dd3a9feaa7ef414c53b.jpg"]
+    },
+    {
+      "id": "sculptural-bar-stool",
+      "category": "furniture",
+      "title": {"zh": "高脚椅", "en": "Sculptural Bar Stool"},
+      "subtitle": {"zh": "座椅", "en": "Seating"},
+      "description": {"zh": "细长椅腿与薄型座面形成轻盈的高脚椅轮廓。", "en": "Slender legs and a slim seat create a light silhouette for this tall stool."},
+      "year": "",
+      "images": ["https://static.wixstatic.com/media/dde4a2_84db041e62844a218bf1fcd8d30f1e20~mv2_d_1900_2480_s_2.jpg"]
+    },
+    {
+      "id": "trube-seating",
+      "category": "furniture",
+      "title": {"zh": "TRUBE座椅", "en": "TRUBE Seating"},
+      "subtitle": {"zh": "座椅系列", "en": "Seating collection"},
+      "description": {"zh": "TRUBE 以连续的圆润轮廓构成富有雕塑感的座椅组合。", "en": "TRUBE forms a sculptural seating arrangement with a continuous, rounded profile."},
+      "year": "",
+      "images": ["https://static.wixstatic.com/media/dde4a2_a30e0e84f510499f92a3f387e302cdf1~mv2.jpg"]
+    },
+    {
+      "id": "upholstered-chair",
+      "category": "furniture",
+      "title": {"zh": "软包单椅", "en": "Upholstered Chair"},
+      "subtitle": {"zh": "座椅", "en": "Seating"},
+      "description": {"zh": "轻巧的椅架承托紧凑的软包座面，适合日常停留。", "en": "A light chair frame supports a compact upholstered seat for everyday pauses."},
+      "year": "",
+      "images": ["https://static.wixstatic.com/media/dde4a2_a6d708ea8e2a407c93e26a066afaa5a2.jpg"]
+    },
+    {
+      "id": "folding-screen",
+      "category": "furniture",
+      "title": {"zh": "折叠屏风", "en": "Folding Screen"},
+      "subtitle": {"zh": "空间家具", "en": "Spatial furniture"},
+      "description": {"zh": "几何纹样为屏风带来通透的分隔效果与东方气息。", "en": "Geometric pattern gives this folding screen a permeable division and a quiet Eastern character."},
+      "year": "",
+      "images": ["https://static.wixstatic.com/media/dde4a2_3d5436fd620a4fff835b4363b2868455~mv2.jpg"]
+    },
+    {
+      "id": "display-table",
+      "category": "furniture",
+      "title": {"zh": "双层展示桌", "en": "Two-Tier Display Table"},
+      "subtitle": {"zh": "桌几", "en": "Tables"},
+      "description": {"zh": "双层结构兼顾摆放与展示，以轻巧轮廓融入空间。", "en": "A two-tier structure balances display and utility in a light, open form."},
+      "year": "",
+      "images": ["https://static.wixstatic.com/media/dde4a2_10e71e02a65d450fb1fd740a9d17313f~mv2_d_1552_2348_s_2.jpg"]
+    },
+    {
+      "id": "coffee-table",
+      "category": "furniture",
+      "title": {"zh": "茶几", "en": "Coffee Table"},
+      "subtitle": {"zh": "桌几", "en": "Tables"},
+      "description": {"zh": "简洁的桌面与轻盈支架组合，回应客厅中的日常使用。", "en": "A simple top and light base respond to everyday use in the living room."},
+      "year": "",
+      "images": ["https://static.wixstatic.com/media/dde4a2_c04a941bcb6e4f45983ccb967b2aab67.jpg"]
+    },
+    {
+      "id": "side-table",
+      "category": "furniture",
+      "title": {"zh": "边几", "en": "Side Table"},
+      "subtitle": {"zh": "桌几", "en": "Tables"},
+      "description": {"zh": "轻巧的边几以简洁结构补充居家中的置物功能。", "en": "A compact side table adds a simple, useful surface to the home."},
+      "year": "",
+      "images": ["https://static.wixstatic.com/media/dde4a2_36b3500afb33448880c721b2c6735ddb~mv2.jpg"]
+    },
+    {
+      "id": "lotus-marble-candleholder",
+      "category": "objects",
+      "title": {"zh": "LOTUS云石烛台", "en": "LOTUS Marble Candleholder"},
+      "subtitle": {"zh": "云石饰品", "en": "Marble object"},
+      "description": {"zh": "LOTUS 烛台从莲瓣形态汲取灵感，以云石的透光质感围合烛光，为日常空间带来温润、安静的光。", "en": "Inspired by lotus petals, the LOTUS candleholder uses the translucency of marble to gather candlelight and bring a warm, quiet glow to everyday spaces."},
+      "year": "",
+      "images": [
+        "/assets/products/lotus/lotus-01.jpg",
+        "/assets/products/lotus/lotus-02.jpg",
+        "/assets/products/lotus/lotus-03.jpg",
+        "/assets/products/lotus/lotus-04.jpg",
+        "/assets/products/lotus/lotus-05.jpg",
+        "/assets/products/lotus/lotus-06.jpg",
+        "/assets/products/lotus/lotus-07.jpg",
+        "/assets/products/lotus/lotus-08.jpg",
+        "/assets/products/lotus/lotus-09.jpg",
+        "/assets/products/lotus/lotus-10.jpg",
+        "/assets/products/lotus/lotus-11.jpg",
+        "/assets/products/lotus/lotus-12.jpg",
+        "/assets/products/lotus/lotus-13.jpg",
+        "/assets/products/lotus/lotus-14.jpg",
+        "/assets/products/lotus/lotus-15.jpg",
+        "/assets/products/lotus/lotus-16.jpg",
+        "/assets/products/lotus/lotus-17.jpg"
+      ]
+    }
+  ]
+}
