@@ -85,7 +85,7 @@ document.querySelectorAll("#mobile a").forEach(link => link.addEventListener("cl
 window.addEventListener("hashchange", renderRoute);
 setLang();
 
-fetch("/content/projects.json").then(response => {
+fetch("/content/projects.json?v=projects-20261217").then(response => {
   if (!response.ok) throw new Error("Project content unavailable");
   return response.json();
 }).then(data => {
@@ -94,7 +94,7 @@ fetch("/content/projects.json").then(response => {
   renderRoute();
 }).catch(() => renderRoute());
 
-fetch("/content/home.json").then(response => response.json()).then(data => {
+fetch("/content/home.json?v=projects-20261217").then(response => response.json()).then(data => {
   if (data.email) {
     const link = document.querySelector(".email");
     link.href = `mailto:${data.email}`;
