@@ -75,3 +75,4 @@
 .brand img{width:148px;height:auto;max-height:72px;object-fit:contain;object-position:left center;mix-blend-mode:multiply}
 .bottom .brand img{width:148px;height:auto;max-height:72px;mix-blend-mode:normal}
 @media(max-width:750px){.brand img,.bottom .brand img{width:120px;height:auto;max-height:58px}}
+h1 .bilingual-title-en,h2 .bilingual-title-en,h3 .bilingual-title-en{font-size:.666em}
