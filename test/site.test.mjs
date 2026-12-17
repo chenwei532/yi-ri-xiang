@@ -43,7 +43,7 @@ test("project detail routes render from the project directory", () => {
 });
 
 test("furniture and LOTUS each have a category and individual detail route", () => {
-  assert.equal(products.products.filter(item => item.category === "furniture").length, 15);
+  assert.equal(products.products.filter(item => item.category === "furniture").length, 13);
   const lotus = products.products.filter(item => item.category === "objects");
   assert.equal(lotus.length, 1);
   assert.equal(lotus[0].id, "lotus-marble-candleholder");
@@ -78,6 +78,6 @@ test("production build includes project content and custom domain", async () => 
   await access("dist/content/products.json");
   await access("dist/assets/products/lotus/lotus-17.jpg");
   assert.equal(JSON.parse(await readFile("dist/content/projects.json", "utf8")).projects.length, 7);
-  assert.equal(JSON.parse(await readFile("dist/content/products.json", "utf8")).products.length, 16);
+  assert.equal(JSON.parse(await readFile("dist/content/products.json", "utf8")).products.length, 14);
   assert.equal((await readFile("dist/CNAME", "utf8")).trim(), "www.tantatemps.com");
 });

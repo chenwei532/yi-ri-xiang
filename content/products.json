@@ -121,26 +121,6 @@
       ]
     },
     {
-      "id": "ting-h1d37",
-      "category": "furniture",
-      "title": {
-        "zh": "TING H1D37沙发",
-        "en": "TING H1D37 Sofa"
-      },
-      "subtitle": {
-        "zh": "座椅",
-        "en": "Seating"
-      },
-      "description": {
-        "zh": "TING H1D37 以模块化座位和清晰的木质线条构成沙发系列。",
-        "en": "The TING H1D37 sofa collection pairs modular seating with clean timber lines."
-      },
-      "year": "2016",
-      "images": [
-        "https://static.wixstatic.com/media/dde4a2_1e89e5be88474855ace7b6ed75e5525d~mv2_d_1495_1658_s_2.png"
-      ]
-    },
-    {
       "id": "upholstered-stools",
       "category": "furniture",
       "title": {
@@ -198,26 +178,6 @@
       "year": "",
       "images": [
         "https://static.wixstatic.com/media/dde4a2_a30e0e84f510499f92a3f387e302cdf1~mv2.jpg"
-      ]
-    },
-    {
-      "id": "upholstered-chair",
-      "category": "furniture",
-      "title": {
-        "zh": "软包单椅",
-        "en": "Upholstered Chair"
-      },
-      "subtitle": {
-        "zh": "座椅",
-        "en": "Seating"
-      },
-      "description": {
-        "zh": "轻巧的椅架承托紧凑的软包座面，适合日常停留。",
-        "en": "A light chair frame supports a compact upholstered seat for everyday pauses."
-      },
-      "year": "",
-      "images": [
-        "https://static.wixstatic.com/media/dde4a2_a6d708ea8e2a407c93e26a066afaa5a2.jpg"
       ]
     },
     {
