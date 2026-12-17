@@ -77,6 +77,9 @@ test("production build includes project content and custom domain", async () => 
   await access("dist/script.js");
   await access("dist/content/products.json");
   await access("dist/assets/products/lotus/lotus-17.jpg");
+  await access("dist/assets/home/nongfengzhai-hero.jpg");
+  assert.ok(html.includes("hero-home"));
+  assert.ok(html.includes("/assets/home/nongfengzhai-hero.jpg"));
   assert.equal(JSON.parse(await readFile("dist/content/projects.json", "utf8")).projects.length, 7);
   assert.equal(JSON.parse(await readFile("dist/content/products.json", "utf8")).products.length, 14);
   assert.equal((await readFile("dist/CNAME", "utf8")).trim(), "www.tantatemps.com");

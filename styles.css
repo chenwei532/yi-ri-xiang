@@ -76,3 +76,9 @@
 .bottom .brand img{width:148px;height:auto;max-height:72px;mix-blend-mode:normal}
 @media(max-width:750px){.brand img,.bottom .brand img{width:120px;height:auto;max-height:58px}}
 h1 .bilingual-title-en,h2 .bilingual-title-en,h3 .bilingual-title-en{font-size:.666em}
+/* Home hero typography sits within the open wall in the Nongfengzhai photo. */
+.hero-home>img{object-position:center center}
+.hero-home .shade{background:linear-gradient(90deg,#21180f22 0%,transparent 36%),linear-gradient(0deg,#21180f24,transparent 36%)}
+.hero-home .hero-copy{left:5.5%;top:50%;bottom:auto;transform:translateY(-50%);width:min(19vw,360px);}
+.hero-home h1{font-size:clamp(34px,3vw,52px);line-height:1.42;margin:22px 0 28px;letter-spacing:.035em}
+@media(max-width:750px){.hero-home{height:80svh;min-height:570px;max-height:760px}.hero-home>img{object-position:left center}.hero-home .hero-copy{left:6%;right:auto;width:50%;top:50%;bottom:auto;transform:translateY(-50%)}.hero-home h1{font-size:clamp(28px,8vw,38px);line-height:1.42;margin:18px 0 25px}.hero-home .shade{background:linear-gradient(90deg,#21180f33,transparent 72%)}}
