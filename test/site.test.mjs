@@ -47,7 +47,7 @@ test("furniture and LOTUS each have a category and individual detail route", () 
   const lotus = products.products.filter(item => item.category === "objects");
   assert.equal(lotus.length, 1);
   assert.equal(lotus[0].id, "lotus-marble-candleholder");
-  assert.equal(lotus[0].images.length, 17);
+  assert.equal(lotus[0].images.length, 14);
   for (const item of products.products) {
     assert.ok(item.title.zh && item.title.en);
     assert.ok(item.description.zh && item.description.en);

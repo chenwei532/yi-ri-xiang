@@ -72,3 +72,6 @@
 .bottom .brand img{width:124px;height:72px}
 .bilingual-title-en{display:inline-block;margin-left:.55em;font-size:.333em;font-weight:400;letter-spacing:0;line-height:1.4;vertical-align:baseline;white-space:nowrap;color:var(--muted)}
 @media(max-width:750px){.brand img,.bottom .brand img{width:92px;height:54px}}
+.brand img{width:148px;height:auto;max-height:72px;object-fit:contain;object-position:left center;mix-blend-mode:multiply}
+.bottom .brand img{width:148px;height:auto;max-height:72px;mix-blend-mode:normal}
+@media(max-width:750px){.brand img,.bottom .brand img{width:120px;height:auto;max-height:58px}}
