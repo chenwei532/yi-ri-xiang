@@ -85,7 +85,7 @@ document.querySelectorAll("#mobile a").forEach(link => link.addEventListener("cl
 window.addEventListener("hashchange", renderRoute);
 setLang();
 
-fetch("/content/projects.json?v=logo-redhouse-contact-20261218").then(response => {
+fetch("/content/projects.json?v=site-final-20261218b").then(response => {
   if (!response.ok) throw new Error("Project content unavailable");
   return response.json();
 }).then(data => {
@@ -94,7 +94,7 @@ fetch("/content/projects.json?v=logo-redhouse-contact-20261218").then(response =
   renderRoute();
 }).catch(() => renderRoute());
 
-fetch("/content/home.json?v=logo-redhouse-contact-20261218").then(response => response.json()).then(data => {
+fetch("/content/home.json?v=site-final-20261218b").then(response => response.json()).then(data => {
   if (data.email) {
     const link = document.querySelector(".email");
     link.href = `mailto:${data.email}`;
