@@ -104,6 +104,8 @@ test("Maple House has local images and requested credits", async () => {
   const project = directory.projects.find(item => item.id === "nongfeng-residence");
   assert.equal(project.category, "residential");
   assert.equal(project.year, "2026");
+  assert.equal(project.images.length, 15);
+  assert.ok(project.images[0].endsWith("/01.jpg"));
   assert.ok(!project.images.some(image => image.endsWith("/02.jpg")));
   assert.equal(project.title.zh, "弄枫斋");
   assert.ok(project.credits.some(credit => credit.includes("Styling") && credit.includes("徐艺文")));
