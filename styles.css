@@ -114,3 +114,18 @@ h1 .bilingual-title-en,h2 .bilingual-title-en,h3 .bilingual-title-en{font-size:.
 .press-gallery img{width:100%;height:auto;display:block}
 .press-links{display:flex;flex-wrap:wrap;gap:20px;font-size:14px}
 @media(max-width:750px){.quote p{font-size:15px}.press-page,.press-detail{padding:32px 7% 70px}.press-page>h1,.press-detail>h1{margin:40px 0 30px}.press-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 4%}.press-card h2{font-size:14px}.press-gallery{grid-template-columns:1fr;gap:14px}}
+/* Profile spread */
+.about-detail-page .about-profile{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:0;align-items:stretch;padding:0;margin:44px 0 68px;background:#0b0c0e;color:#e9e6df}
+.about-detail-page .about-profile-copy{padding:clamp(28px,5vw,82px);align-self:center;min-width:0}
+.about-detail-page .about-profile figure{margin:0;width:100%;height:100%;max-height:none;display:flex;align-items:center;background:#0b0c0e;overflow:visible}
+.about-detail-page .about-profile figure img{display:block;width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain}
+.about-wordmark{position:relative;width:clamp(115px,15vw,220px);margin:0 0 38px;color:#b5aa98;user-select:text}
+.about-wordmark-en{display:grid;gap:.06em;font-family:"DM Sans",Arial,sans-serif;font-size:clamp(19px,2.6vw,39px);font-weight:400;line-height:1.02;letter-spacing:.14em}
+.about-wordmark-en span{display:block}
+.about-wordmark-zh{position:absolute;left:5%;top:50%;transform:translateY(-50%);font-family:"STKaiti","KaiTi","Kaiti SC",serif;font-size:clamp(30px,4vw,60px);font-weight:700;letter-spacing:.02em;line-height:1;color:#fff;white-space:nowrap}
+.about-profile-copy .about-kicker,.about-profile-copy .about-role{color:#b9b3a8}
+.about-profile-copy h1{font-size:clamp(30px,3.6vw,55px);margin:12px 0 8px}
+.about-profile-copy .about-role{margin-bottom:20px}
+.about-profile-copy .about-bio{font-size:clamp(14px,1.15vw,18px);line-height:1.8;color:#d0cbc1;margin:0 0 14px}
+.about-profile-copy .about-contact-link{color:#e9e6df}
+@media(max-width:750px){.about-detail-page .about-profile{grid-template-columns:1fr;margin:26px 0 42px}.about-detail-page .about-profile-copy{padding:28px}.about-detail-page .about-profile figure{height:auto}.about-wordmark{width:145px;margin-bottom:25px}.about-wordmark-en{font-size:25px}.about-wordmark-zh{font-size:38px}.about-profile-copy .about-bio{font-size:15px}}
