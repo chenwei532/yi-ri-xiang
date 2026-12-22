@@ -180,7 +180,7 @@ fetch("/content/about.json?v=about-profile-20261220").then(response => response.
   if (location.hash === "#about") renderRoute();
 }).catch(() => {});
 
-fetch("/content/press.json?v=20261224").then(response => response.json()).then(data => {
+fetch("/content/press.json?v=clean-press-20261231").then(response => response.json()).then(data => {
   pressEntries = Array.isArray(data.entries) ? data.entries : [];
   if (location.hash.startsWith("#press")) renderRoute();
 }).catch(() => {});
