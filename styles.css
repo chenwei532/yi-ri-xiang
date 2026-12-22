@@ -160,3 +160,8 @@ body:has(.about-detail-page) #projectRoute{background:#0b0c0e;color:#e9e6df}
  .about-layout .about-profile-copy .about-bio{font-size:15px;line-height:1.8;margin-bottom:12px}
 }
 .about-logo-image{filter:invert(1) hue-rotate(180deg)}
+
+/* Design statement over the image */
+.quote>div{top:8%;left:10.5%;right:auto;transform:none;background:rgba(20,20,18,.48);padding:clamp(18px,2.3vw,36px);max-width:79%}
+.quote>div p{margin:12px 0 0}
+@media(max-width:750px){.quote>div{top:7%;left:7%;right:7%;max-width:none;padding:16px}}
