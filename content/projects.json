@@ -312,6 +312,7 @@
     },
     {
       "id": "qin-residence",
+      "cover": "/assets/projects/qin/cover-008.jpg",
       "category": "residential",
       "title": {
         "zh": "勤宅",
