@@ -36,11 +36,11 @@ function setLang() {
 function projectURL(item) { return `#projects/${item.category}/${encodeURIComponent(item.id)}`; }
 function renderHomeCards() {
   const features = [
-    ["#home", "residential", "homeTitle", "Residential"],
-    ["#cafe", "commercial", "cafeTitle", "Commercial"]
+    ["#home", "residential", "la-maison-rouge"],
+    ["#cafe", "commercial", "laibei-1087"]
   ];
-  for (const [selector, category, titleKey] of features) {
-    const item = projectList.find(project => project.category === category);
+  for (const [selector, category, id] of features) {
+    const item = projectList.find(project => project.id === id);
     const card = document.querySelector(selector);
     if (!item || !card) continue;
     card.href = projectURL(item);
@@ -149,7 +149,7 @@ document.querySelectorAll("#mobile a").forEach(link => link.addEventListener("cl
 window.addEventListener("hashchange", renderRoute);
 setLang();
 
-fetch("/content/projects.json?v=yiri-cover-20261231").then(response => {
+fetch("/content/projects.json?v=featured-red-house-20261231").then(response => {
   if (!response.ok) throw new Error("Project content unavailable");
   return response.json();
 }).then(data => {
