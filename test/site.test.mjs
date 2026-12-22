@@ -19,15 +19,15 @@ test("navigation includes the requested Chinese and English sections", () => {
 });
 
 test("Behance projects are assigned to the requested categories", () => {
-  assert.equal(directory.projects.length, 7);
+  assert.equal(directory.projects.length, 8);
   assert.deepEqual(directory.projects.filter(project => project.category === "commercial").map(project => project.id), ["laibei-1087", "rubbing-shop"]);
-  assert.equal(directory.projects.filter(project => project.category === "residential").length, 5);
+  assert.equal(directory.projects.filter(project => project.category === "residential").length, 6);
   for (const project of directory.projects) {
     assert.ok(project.title.zh && project.title.en, `${project.id} has both titles`);
     assert.ok(project.description.zh && project.description.en, `${project.id} has bilingual detail copy`);
     assert.equal(Object.hasOwn(project, "source"), false, `${project.id} has no Behance source link`);
     assert.ok(project.images.length > 0, `${project.id} has images`);
-    assert.ok(project.images.every(image => image.includes("behance.net/")), `${project.id} images point to Behance`);
+    assert.ok(project.images.every(image => image.includes("behance.net/") || image.startsWith("/assets/projects/")), `${project.id} images have a supported source`);
   }
 });
 
@@ -95,7 +95,15 @@ test("production build includes project content and custom domain", async () => 
   await access("dist/assets/about/chen-wei.jpg");
   assert.ok(html.includes("hero-home"));
   assert.ok(html.includes("/assets/home/nongfengzhai-hero.jpg"));
-  assert.equal(JSON.parse(await readFile("dist/content/projects.json", "utf8")).projects.length, 7);
+  assert.equal(JSON.parse(await readFile("dist/content/projects.json", "utf8" )).projects.length, 8);
   assert.equal(JSON.parse(await readFile("dist/content/products.json", "utf8")).products.length, 14);
   assert.equal((await readFile("dist/CNAME", "utf8")).trim(), "www.tantatemps.com");
+});
+
+test("Maple House has local images and requested credits", async () => {
+  const project = directory.projects.find(item => item.id === "nongfeng-residence");
+  assert.equal(project.category, "residential");
+  assert.equal(project.title.zh, "弄封斋");
+  assert.ok(project.credits.some(credit => credit.includes("Styling") && credit.includes("徐艺文")));
+  for (const image of project.images) await access("dist" + image);
 });

@@ -54,7 +54,7 @@ function renderHomeCards() {
 function categoryPage(category) {
   const items = projectList.filter(item => item.category === category);
   if (!items.length) return `<section class="directory-page"><a class="route-back" href="#projects">${copy[lang].backProjects}</a><p>${copy[lang].notFound}</p></section>`;
-  const cards = items.map((item, index) => `<a class="directory-card ${index % 3 === 1 ? "directory-card-offset" : ""}" href="${projectURL(item)}"><img src="${escapeHTML(item.images[0])}" alt="${escapeHTML(t(item.title))}" loading="lazy"><div class="directory-card-meta"><small>${escapeHTML(t(item.subtitle))}</small><span>${escapeHTML(t(item.location))} · ${escapeHTML(item.year)}</span></div><h2>${titleMarkup(item.title)}</h2><span class="card-arrow">↗</span></a>`).join("");
+  const cards = items.map((item, index) => `<a class="directory-card ${index % 3 === 1 ? "directory-card-offset" : ""}" href="${projectURL(item)}"><img src="${escapeHTML(item.images[0])}" alt="${escapeHTML(t(item.title))}" loading="lazy"><div class="directory-card-meta"><small>${escapeHTML(t(item.subtitle))}</small><span>${escapeHTML(t(item.location))}${item.year ? ` · ${escapeHTML(item.year)}` : ""}</span></div><h2>${titleMarkup(item.title)}</h2><span class="card-arrow">↗</span></a>`).join("");
   return `<section class="directory-page"><div class="route-kicker"><a href="#projects">${copy[lang].projects}</a><span>/</span><span>${copy[lang][category]}</span></div><div class="directory-intro"><small>${copy[lang].categoryNote} / ${items.length.toString().padStart(2, "0")}</small><h1>${copy[lang][category]}</h1><p>${copy[lang].categoryIntro[category]}</p></div><div class="directory-grid">${cards}</div><a class="route-back route-back-bottom" href="#projects">← ${copy[lang].backProjects}</a></section>`;
 }
 function productURL(item) { return `#products/${item.category}/${encodeURIComponent(item.id)}`; }
@@ -149,7 +149,7 @@ document.querySelectorAll("#mobile a").forEach(link => link.addEventListener("cl
 window.addEventListener("hashchange", renderRoute);
 setLang();
 
-fetch("/content/projects.json?v=products-bilingual-20261218").then(response => {
+fetch("/content/projects.json?v=nongfeng-20261228").then(response => {
   if (!response.ok) throw new Error("Project content unavailable");
   return response.json();
 }).then(data => {

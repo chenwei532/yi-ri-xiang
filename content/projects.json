@@ -1,6 +1,67 @@
 {
   "projects": [
     {
+      "id": "nongfeng-residence",
+      "category": "residential",
+      "title": {
+        "zh": "弄封斋",
+        "en": "Maple House"
+      },
+      "subtitle": {
+        "zh": "西安 · 顶跃复式住宅",
+        "en": "Xi’an · Duplex residence"
+      },
+      "location": {
+        "zh": "中国 · 西安",
+        "en": "Xi’an, China"
+      },
+      "year": "",
+      "area": {
+        "zh": "280㎡ · 私宅",
+        "en": "280 m² · Private residence"
+      },
+      "description": {
+        "zh": "这座位于西安的 280㎡ 顶跃复式住宅，为一对热爱传统文化与收藏的夫妇而设计。项目借鉴东方园林的借景手法，将城墙线条、石窟壁龛与温润木材融入现代生活。屋顶枫园随四季变换色彩，茶室的横向长窗将园景引入室内。收藏的陶瓷、木器与文房雅器分布在各个生活区域，让器物融入日常。",
+        "en": "This 280 m² rooftop duplex in Xi’an was designed for a couple who collect traditional objects. Inspired by the borrowed views of Chinese gardens, the design reinterprets the city wall and grotto niches through warm timber and contemporary details. A rooftop maple garden changes with the seasons, framed by the tea room’s long horizontal window. Ceramics, wooden objects and scholar’s artifacts find a place in everyday life."
+      },
+      "credits": [
+        "Design · TANT A TEMPS DESIGN / 一日向设计",
+        "Lead designer · Wei Chen / 陈伟",
+        "Styling · Wei Chen / 陈伟  Yiwen Xu / 徐艺文",
+        "Photography · STUDIO TEN–Tan Xiao / 十摄影工作室–谭啸"
+      ],
+      "images": [
+        "/assets/projects/nongfeng/01.jpg",
+        "/assets/projects/nongfeng/02.jpg",
+        "/assets/projects/nongfeng/03.jpg",
+        "/assets/projects/nongfeng/04.jpg",
+        "/assets/projects/nongfeng/05.jpg",
+        "/assets/projects/nongfeng/06.jpg",
+        "/assets/projects/nongfeng/07.jpg",
+        "/assets/projects/nongfeng/08.jpg",
+        "/assets/projects/nongfeng/09.jpg",
+        "/assets/projects/nongfeng/10.jpg",
+        "/assets/projects/nongfeng/11.jpg",
+        "/assets/projects/nongfeng/12.jpg",
+        "/assets/projects/nongfeng/13.jpg",
+        "/assets/projects/nongfeng/14.jpg",
+        "/assets/projects/nongfeng/15.jpg",
+        "/assets/projects/nongfeng/16.jpg",
+        "/assets/projects/nongfeng/17.jpg",
+        "/assets/projects/nongfeng/18.jpg",
+        "/assets/projects/nongfeng/19.jpg",
+        "/assets/projects/nongfeng/20.jpg",
+        "/assets/projects/nongfeng/21.jpg",
+        "/assets/projects/nongfeng/22.jpg",
+        "/assets/projects/nongfeng/23.jpg",
+        "/assets/projects/nongfeng/24.jpg",
+        "/assets/projects/nongfeng/25.jpg",
+        "/assets/projects/nongfeng/26.jpg",
+        "/assets/projects/nongfeng/27.jpg",
+        "/assets/projects/nongfeng/28.jpg"
+      ]
+    },
+    {
       "id": "laibei-1087",
       "category": "commercial",
       "title": {
