@@ -4,7 +4,7 @@
       "id": "nongfeng-residence",
       "category": "residential",
       "title": {
-        "zh": "弄封斋",
+        "zh": "弄枫斋",
         "en": "Maple House"
       },
       "subtitle": {
@@ -15,7 +15,7 @@
         "zh": "中国 · 西安",
         "en": "Xi’an, China"
       },
-      "year": "",
+      "year": "2026",
       "area": {
         "zh": "280㎡ · 私宅",
         "en": "280 m² · Private residence"
@@ -32,7 +32,6 @@
       ],
       "images": [
         "/assets/projects/nongfeng/01.jpg",
-        "/assets/projects/nongfeng/02.jpg",
         "/assets/projects/nongfeng/03.jpg",
         "/assets/projects/nongfeng/04.jpg",
         "/assets/projects/nongfeng/05.jpg",
