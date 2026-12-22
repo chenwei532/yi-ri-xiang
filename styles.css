@@ -141,3 +141,22 @@ body:has(.about-detail-page) #projectRoute{background:#0b0c0e;color:#e9e6df}
 .about-detail-page .about-details-grid ul{color:#d0cbc1}
 .about-detail-page .about-details-grid small{color:#b9b3a8}
 @media(max-width:750px){.about-detail-page{padding:26px 7% 65px}.about-detail-page .about-profile{grid-template-columns:1fr;gap:20px;margin:20px 0 36px}.about-detail-page .about-profile-copy{padding:12px 0;width:100%}.about-detail-page .about-profile figure{width:min(100%,420px)}}
+/* Preserve the complete artwork, including the circle and geometric details. */
+.about-detail-page .about-layout{display:block;position:relative;container-type:inline-size;background:#0b0c0e;gap:0}
+.about-layout-art{display:block;width:100%;height:auto}
+.about-detail-page .about-layout .about-profile-copy{position:absolute;left:20.2%;top:12.5%;width:23%;padding:0;display:block}
+.about-logo-image{display:block;width:83%;height:auto;filter:grayscale(1) invert(1);margin:0 0 5.1cqw;user-select:none}
+.about-layout .about-profile-copy h1{font-size:2.05cqw;margin:0 0 .7cqw;line-height:1.2}
+.about-layout .about-profile-copy h1 .bilingual-title-en{font-size:1.55cqw}
+.about-layout .about-profile-copy .about-role{font-size:.85cqw;margin:0 0 1cqw}
+.about-layout .about-profile-copy .about-bio{font-size:1.02cqw;line-height:1.65;margin:0 0 .8cqw}
+.about-layout .about-contact-link{font-size:.85cqw;margin-top:.5cqw;padding-bottom:3px}
+@media(max-width:750px){
+ .about-detail-page .about-layout .about-profile-copy{position:static;width:100%;padding:22px 0}
+ .about-logo-image{width:125px;margin:0 0 24px}
+ .about-layout .about-profile-copy h1{font-size:34px;margin:0 0 8px}
+ .about-layout .about-profile-copy h1 .bilingual-title-en{font-size:20px}
+ .about-layout .about-profile-copy .about-role,.about-layout .about-contact-link{font-size:12px;margin-bottom:14px}
+ .about-layout .about-profile-copy .about-bio{font-size:15px;line-height:1.8;margin-bottom:12px}
+}
+.about-logo-image{filter:invert(1) hue-rotate(180deg)}
