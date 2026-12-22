@@ -70,12 +70,12 @@
 /* Bilingual project names and the supplied studio logo */
 .brand img{width:124px;height:72px}
 .bottom .brand img{width:124px;height:72px}
-.bilingual-title-en{display:inline-block;margin-left:.55em;font-size:.666em;font-weight:400;letter-spacing:0;line-height:1.4;vertical-align:baseline;white-space:nowrap;color:var(--muted)}.bilingual-title-en::before{content:"|";display:inline-block;margin-right:.55em;color:var(--muted);font-weight:300}.route-kicker .bilingual-title-en{display:none}
+.bilingual-title-en{display:inline-block;margin-left:.55em;font-size:.444em;font-weight:400;letter-spacing:0;line-height:1.4;vertical-align:baseline;white-space:nowrap;color:var(--muted)}.bilingual-title-en::before{content:"|";display:inline-block;margin-right:.55em;color:var(--muted);font-weight:300}.route-kicker .bilingual-title-en{display:none}
 @media(max-width:750px){.brand img,.bottom .brand img{width:92px;height:54px}}
 .brand img{width:148px;height:auto;max-height:72px;object-fit:contain;object-position:left center;mix-blend-mode:multiply}
 .bottom .brand img{width:148px;height:auto;max-height:72px;mix-blend-mode:normal}
 @media(max-width:750px){.brand img,.bottom .brand img{width:120px;height:auto;max-height:58px}}
-h1 .bilingual-title-en,h2 .bilingual-title-en,h3 .bilingual-title-en{font-size:.666em}
+h1 .bilingual-title-en,h2 .bilingual-title-en,h3 .bilingual-title-en{font-size:.444em}
 /* Home hero typography sits within the open wall in the Nongfengzhai photo. */
 .hero-home{height:min(690px,70vw);min-height:500px}
 .hero-home>img{object-fit:contain;object-position:center center;background:#6d5740}
@@ -147,7 +147,7 @@ body:has(.about-detail-page) #projectRoute{background:#0b0c0e;color:#e9e6df}
 .about-detail-page .about-layout .about-profile-copy{position:absolute;left:20.2%;top:12.5%;width:23%;padding:0;display:block}
 .about-logo-image{display:block;width:83%;height:auto;filter:grayscale(1) invert(1);margin:0 0 5.1cqw;user-select:none}
 .about-layout .about-profile-copy h1{font-size:2.05cqw;margin:0 0 .7cqw;line-height:1.2}
-.about-layout .about-profile-copy h1 .bilingual-title-en{font-size:1.55cqw}
+.about-layout .about-profile-copy h1 .bilingual-title-en{font-size:1.0333cqw}
 .about-layout .about-profile-copy .about-role{font-size:.85cqw;margin:0 0 1cqw}
 .about-layout .about-profile-copy .about-bio{font-size:1.02cqw;line-height:1.65;margin:0 0 .8cqw}
 .about-layout .about-contact-link{font-size:.85cqw;margin-top:.5cqw;padding-bottom:3px}
@@ -155,7 +155,7 @@ body:has(.about-detail-page) #projectRoute{background:#0b0c0e;color:#e9e6df}
  .about-detail-page .about-layout .about-profile-copy{position:static;width:100%;padding:22px 0}
  .about-logo-image{width:125px;margin:0 0 24px}
  .about-layout .about-profile-copy h1{font-size:34px;margin:0 0 8px}
- .about-layout .about-profile-copy h1 .bilingual-title-en{font-size:20px}
+ .about-layout .about-profile-copy h1 .bilingual-title-en{font-size:13.333px}
  .about-layout .about-profile-copy .about-role,.about-layout .about-contact-link{font-size:12px;margin-bottom:14px}
  .about-layout .about-profile-copy .about-bio{font-size:15px;line-height:1.8;margin-bottom:12px}
 }
