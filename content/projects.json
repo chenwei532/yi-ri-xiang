@@ -353,9 +353,10 @@
     {
       "id": "cedrela-house-archive",
       "category": "residential",
+      "cover": "/assets/projects/yiri-xiang/cover-005.jpg",
       "title": {
-        "zh": "红椿宅",
-        "en": "Cedrela House"
+        "zh": "一日向",
+        "en": "Yiri Xiang"
       },
       "subtitle": {
         "zh": "住宅空间",
