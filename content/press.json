@@ -1,0 +1,326 @@
+{
+  "entries": [
+    {
+      "id": "press-01",
+      "title": {
+        "zh": "2026AD100Young",
+        "en": "AD100 Young 2026"
+      },
+      "images": [
+        "/assets/press/press-01-1.jpg",
+        "/assets/press/press-01-2.jpg",
+        "/assets/press/press-01-3.jpg",
+        "/assets/press/press-01-4.jpg",
+        "/assets/press/press-01-5.jpg"
+      ],
+      "links": []
+    },
+    {
+      "id": "press-02",
+      "title": {
+        "zh": "家居廊A-List",
+        "en": "ELLE DECOR A-List"
+      },
+      "images": [
+        "/assets/press/press-02-1.jpg",
+        "/assets/press/press-02-2.jpg",
+        "/assets/press/press-02-3.jpg",
+        "/assets/press/press-02-4.jpg",
+        "/assets/press/press-02-5.jpg"
+      ],
+      "links": []
+    },
+    {
+      "id": "press-03",
+      "title": {
+        "zh": "AD2024",
+        "en": "AD China 2024"
+      },
+      "images": [
+        "/assets/press/press-03-1.jpg",
+        "/assets/press/press-03-2.jpg",
+        "/assets/press/press-03-3.jpg",
+        "/assets/press/press-03-4.jpg",
+        "/assets/press/press-03-5.jpg"
+      ],
+      "links": []
+    },
+    {
+      "id": "press-04",
+      "title": {
+        "zh": "AD2025",
+        "en": "AD China 2025"
+      },
+      "images": [
+        "/assets/press/press-04-1.jpg"
+      ],
+      "links": []
+    },
+    {
+      "id": "press-05",
+      "title": {
+        "zh": "IF2026",
+        "en": "iF Design Award 2026"
+      },
+      "images": [
+        "/assets/press/press-05-1.jpg",
+        "/assets/press/press-05-2.jpg",
+        "/assets/press/press-05-3.jpg",
+        "/assets/press/press-05-4.jpg",
+        "/assets/press/press-05-5.jpg"
+      ],
+      "links": []
+    },
+    {
+      "id": "press-06",
+      "title": {
+        "zh": "2023筑巢奖",
+        "en": "2023 Nest Award"
+      },
+      "images": [
+        "/assets/press/press-06-1.jpg",
+        "/assets/press/press-06-2.jpg",
+        "/assets/press/press-06-3.jpg",
+        "/assets/press/press-06-4.jpg"
+      ],
+      "links": []
+    },
+    {
+      "id": "press-07",
+      "title": {
+        "zh": "dezeen awards",
+        "en": "dezeen awards"
+      },
+      "images": [
+        "/assets/press/press-07-1.jpg",
+        "/assets/press/press-07-2.jpg",
+        "/assets/press/press-07-3.jpg",
+        "/assets/press/press-07-4.jpg",
+        "/assets/press/press-07-5.jpg"
+      ],
+      "links": []
+    },
+    {
+      "id": "press-08",
+      "title": {
+        "zh": "dezeen Magazine",
+        "en": "dezeen Magazine"
+      },
+      "images": [
+        "/assets/press/press-08-1.jpg",
+        "/assets/press/press-08-2.jpg"
+      ],
+      "links": [
+        "https://www.dezeen.com/2026/11/15/tant-a-temps-design-tang-architecture-cafe-laibei-1087-china/"
+      ]
+    },
+    {
+      "id": "press-09",
+      "title": {
+        "zh": "e-architect",
+        "en": "e-architect"
+      },
+      "images": [
+        "/assets/press/press-09-1.jpg"
+      ],
+      "links": [
+        "https://www.e-architect.com/china/laibei1087-xian-beilin-museum-shaanxi-china"
+      ]
+    },
+    {
+      "id": "press-10",
+      "title": {
+        "zh": "architonic",
+        "en": "architonic"
+      },
+      "images": [
+        "/assets/press/press-10-1.jpg"
+      ],
+      "links": [
+        "https://www.architonic.com/en/pr/laibei-1087/20371527"
+      ]
+    },
+    {
+      "id": "press-11",
+      "title": {
+        "zh": "NEO2",
+        "en": "NEO2"
+      },
+      "images": [
+        "/assets/press/press-11-1.jpg",
+        "/assets/press/press-11-2.jpg"
+      ],
+      "links": [
+        "https://www.neo2.com/tant-a-temps-design/"
+      ]
+    },
+    {
+      "id": "press-12",
+      "title": {
+        "zh": "INTERIOR+DESIG",
+        "en": "INTERIOR+DESIG"
+      },
+      "images": [
+        "/assets/press/press-12-1.jpg",
+        "/assets/press/press-12-2.jpg",
+        "/assets/press/press-12-3.jpg",
+        "/assets/press/press-12-4.jpg",
+        "/assets/press/press-12-5.jpg"
+      ],
+      "links": [
+        "https://www.interior.ru/place/23104-yarkoe-kafe-v-istoricheskom-zdanii-v-kitae-proekt-studii-tant-a-temps-design.html"
+      ]
+    },
+    {
+      "id": "press-13",
+      "title": {
+        "zh": "visualatelier8",
+        "en": "visualatelier8"
+      },
+      "images": [
+        "/assets/press/press-13-1.jpg"
+      ],
+      "links": [
+        "https://visualatelier8.com/category/architecture/"
+      ]
+    },
+    {
+      "id": "press-14",
+      "title": {
+        "zh": "einpresswire",
+        "en": "einpresswire"
+      },
+      "images": [
+        "/assets/press/press-14-1.jpg"
+      ],
+      "links": [
+        "https://www.einpresswire.com/article/964009654/maple-house-a-280-m-penthouse-duplex-in-xi-an-with-a-rooftop-maple-garden"
+      ]
+    },
+    {
+      "id": "press-15",
+      "title": {
+        "zh": "elledeco VET",
+        "en": "elledeco VET"
+      },
+      "images": [
+        "/assets/press/press-15-1.jpg"
+      ],
+      "links": [
+        "https://www.instagram.com/p/Df_3TWHERzz/?jplx=MWliM2M1MjluNGdpYg%3D%3D"
+      ]
+    },
+    {
+      "id": "press-16",
+      "title": {
+        "zh": "发现中国好设计100",
+        "en": "Discover 100 Good Designs in China"
+      },
+      "images": [
+        "/assets/press/press-16-1.jpg",
+        "/assets/press/press-16-2.jpg",
+        "/assets/press/press-16-3.jpg",
+        "/assets/press/press-16-4.jpg",
+        "/assets/press/press-16-5.jpg"
+      ],
+      "links": []
+    },
+    {
+      "id": "press-17",
+      "title": {
+        "zh": "DESIGNHome2015",
+        "en": "DESIGNHome2015"
+      },
+      "images": [
+        "/assets/press/press-17-1.jpg",
+        "/assets/press/press-17-2.jpg",
+        "/assets/press/press-17-3.jpg",
+        "/assets/press/press-17-4.jpg",
+        "/assets/press/press-17-5.jpg"
+      ],
+      "links": []
+    },
+    {
+      "id": "press-18",
+      "title": {
+        "zh": "journal-du-design2018",
+        "en": "journal-du-design2018"
+      },
+      "images": [
+        "/assets/press/press-18-1.jpg",
+        "/assets/press/press-18-2.jpg"
+      ],
+      "links": []
+    },
+    {
+      "id": "press-19",
+      "title": {
+        "zh": "人民日报2022",
+        "en": "People’s Daily 2022"
+      },
+      "images": [
+        "/assets/press/press-19-1.jpg"
+      ],
+      "links": [
+        "http://mk.haiwainet.cn/special_html/hk_page/article/hknews-article/20223/31/E_N_20220331_25910342.html?id=E_N_20220331_25910342&contentType=CT001",
+        "http://paper.people.com.cn/rmrbhwb/html/2022-03/31/content_25910342.htm"
+      ]
+    },
+    {
+      "id": "press-20",
+      "title": {
+        "zh": "中国设计师的家",
+        "en": "Homes of Chinese Designers"
+      },
+      "images": [
+        "/assets/press/press-20-1.jpg"
+      ],
+      "links": []
+    },
+    {
+      "id": "press-21",
+      "title": {
+        "zh": "优衣库西安游志",
+        "en": "Uniqlo Xi’an Travel Journal"
+      },
+      "images": [
+        "/assets/press/press-21-1.jpg",
+        "/assets/press/press-21-2.jpg"
+      ],
+      "links": []
+    },
+    {
+      "id": "press-23",
+      "title": {
+        "zh": "AD合集laibei",
+        "en": "AD: Laibei Collection"
+      },
+      "images": [
+        "/assets/press/press-23-1.jpg"
+      ],
+      "links": []
+    },
+    {
+      "id": "press-24",
+      "title": {
+        "zh": "8090",
+        "en": "8090"
+      },
+      "images": [
+        "/assets/press/press-24-1.jpg"
+      ],
+      "links": []
+    },
+    {
+      "id": "press-25",
+      "title": {
+        "zh": "CDA",
+        "en": "CDA"
+      },
+      "images": [
+        "/assets/press/press-25-1.jpg"
+      ],
+      "links": []
+    }
+  ]
+}
