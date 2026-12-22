@@ -402,6 +402,191 @@
         "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/9d582e187000967.65801011972ff.jpg",
         "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/2505b2187000967.6580101197e7a.jpg"
       ]
+    },
+    {
+      "id": "yithe-tea",
+      "category": "commercial",
+      "title": {
+        "zh": "YITHE 以茶",
+        "en": "YITHE Tea"
+      },
+      "subtitle": {
+        "zh": "巴黎 · 奶茶店",
+        "en": "Paris · Tea shop"
+      },
+      "location": {
+        "zh": "法国 · 巴黎",
+        "en": "Paris, France"
+      },
+      "year": "",
+      "area": {
+        "zh": "商业空间",
+        "en": "Commercial space"
+      },
+      "description": {
+        "zh": "以地铁与飞机的乘坐体验为灵感，在紧凑的店铺中组织排队、点单与就座的动线。",
+        "en": "Inspired by the experience of travelling by metro and plane, the compact tea shop organizes queuing, ordering and seating."
+      },
+      "credits": [
+        "Design · TANT A TEMPS DESIGN / 一日向空间设计"
+      ],
+      "images": [
+        "/assets/projects/yithe-tea/01.jpg",
+        "/assets/projects/yithe-tea/02.jpg",
+        "/assets/projects/yithe-tea/03.jpg",
+        "/assets/projects/yithe-tea/04.jpg",
+        "/assets/projects/yithe-tea/05.jpg",
+        "/assets/projects/yithe-tea/06.jpg",
+        "/assets/projects/yithe-tea/07.jpg",
+        "/assets/projects/yithe-tea/08.jpg",
+        "/assets/projects/yithe-tea/09.jpg"
+      ]
+    },
+    {
+      "id": "yithe-boulangerie",
+      "category": "commercial",
+      "title": {
+        "zh": "YITHE 烘焙",
+        "en": "YITHE Boulangerie"
+      },
+      "subtitle": {
+        "zh": "巴黎 · 茶饮与烘焙",
+        "en": "Paris · Tea and bakery"
+      },
+      "location": {
+        "zh": "法国 · 巴黎",
+        "en": "Paris, France"
+      },
+      "year": "",
+      "area": {
+        "zh": "商业空间",
+        "en": "Commercial space"
+      },
+      "description": {
+        "zh": "结合茶饮、烘焙与轻食，两侧橱窗兼作陈列与照明装置，方便顾客选取，也吸引街道上的目光。",
+        "en": "Tea, baked goods and light meals share a compact space. Illuminated displays in the two windows invite customers to browse and collect."
+      },
+      "credits": [
+        "Design · TANT A TEMPS DESIGN / 一日向空间设计"
+      ],
+      "images": [
+        "/assets/projects/yithe-boulangerie/01.jpg",
+        "/assets/projects/yithe-boulangerie/02.jpg",
+        "/assets/projects/yithe-boulangerie/03.jpg",
+        "/assets/projects/yithe-boulangerie/04.jpg",
+        "/assets/projects/yithe-boulangerie/05.jpg",
+        "/assets/projects/yithe-boulangerie/06.jpg",
+        "/assets/projects/yithe-boulangerie/07.jpg",
+        "/assets/projects/yithe-boulangerie/08.jpg",
+        "/assets/projects/yithe-boulangerie/09.jpg",
+        "/assets/projects/yithe-boulangerie/10.jpg",
+        "/assets/projects/yithe-boulangerie/11.jpg",
+        "/assets/projects/yithe-boulangerie/12.jpg"
+      ]
+    },
+    {
+      "id": "yithe-glacerie",
+      "category": "commercial",
+      "title": {
+        "zh": "YITHE 冰淇淋",
+        "en": "YITHE Glacerie"
+      },
+      "subtitle": {
+        "zh": "巴黎 · 茶饮与冰淇淋",
+        "en": "Paris · Tea and ice cream"
+      },
+      "location": {
+        "zh": "法国 · 巴黎",
+        "en": "Paris, France"
+      },
+      "year": "",
+      "area": {
+        "zh": "商业空间",
+        "en": "Commercial space"
+      },
+      "description": {
+        "zh": "延续品牌对交通空间的探索，以更具未来感的空间语言隐藏操作区，将冰淇淋机与交流空间留在前场。",
+        "en": "The design continues the brand’s transport-inspired language in a more futuristic setting, concealing preparation behind doors and opening the front for interaction."
+      },
+      "credits": [
+        "Design · TANT A TEMPS DESIGN / 一日向空间设计"
+      ],
+      "images": [
+        "/assets/projects/yithe-glacerie/01.jpg",
+        "/assets/projects/yithe-glacerie/02.jpg",
+        "/assets/projects/yithe-glacerie/03.jpg",
+        "/assets/projects/yithe-glacerie/04.jpg",
+        "/assets/projects/yithe-glacerie/05.jpg",
+        "/assets/projects/yithe-glacerie/06.jpg",
+        "/assets/projects/yithe-glacerie/07.jpg",
+        "/assets/projects/yithe-glacerie/08.jpg"
+      ]
+    },
+    {
+      "id": "junmo-liuxiang",
+      "category": "commercial",
+      "title": {
+        "zh": "隽墨留香",
+        "en": "Junmo Liuxiang"
+      },
+      "subtitle": {
+        "zh": "商业空间",
+        "en": "Commercial space"
+      },
+      "location": {
+        "zh": "",
+        "en": ""
+      },
+      "year": "",
+      "area": {
+        "zh": "商业空间",
+        "en": "Commercial space"
+      },
+      "description": {
+        "zh": "以墨色、文字与光影营造空间氛围。",
+        "en": "Ink tones, lettering and light shape the atmosphere of the space."
+      },
+      "credits": [
+        "Design · TANT A TEMPS DESIGN / 一日向空间设计"
+      ],
+      "images": [
+        "/assets/projects/junmo-liuxiang/01.jpg",
+        "/assets/projects/junmo-liuxiang/02.jpg",
+        "/assets/projects/junmo-liuxiang/03.jpg"
+      ]
+    },
+    {
+      "id": "beilin-cultural",
+      "category": "commercial",
+      "title": {
+        "zh": "碑林文创",
+        "en": "Beilin Cultural Store"
+      },
+      "subtitle": {
+        "zh": "文创展示空间",
+        "en": "Cultural retail space"
+      },
+      "location": {
+        "zh": "中国 · 西安",
+        "en": "Xi’an, China"
+      },
+      "year": "",
+      "area": {
+        "zh": "商业空间",
+        "en": "Commercial space"
+      },
+      "description": {
+        "zh": "以展陈为中心组织文创零售空间，让文创产品与空间陈设相互呼应。",
+        "en": "A cultural retail space organized around displays of creative products."
+      },
+      "credits": [
+        "Design · TANT A TEMPS DESIGN / 一日向空间设计"
+      ],
+      "images": [
+        "/assets/projects/beilin-cultural/01.jpg",
+        "/assets/projects/beilin-cultural/02.jpg",
+        "/assets/projects/beilin-cultural/03.jpg"
+      ]
     }
   ]
 }

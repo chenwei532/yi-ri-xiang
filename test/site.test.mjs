@@ -19,8 +19,8 @@ test("navigation includes the requested Chinese and English sections", () => {
 });
 
 test("Behance projects are assigned to the requested categories", () => {
-  assert.equal(directory.projects.length, 9);
-  assert.deepEqual(directory.projects.filter(project => project.category === "commercial").map(project => project.id), ["laibei-1087", "tangefang", "rubbing-shop"]);
+  assert.equal(directory.projects.length, 14);
+  assert.deepEqual(directory.projects.filter(project => project.category === "commercial").map(project => project.id), ["laibei-1087", "tangefang", "rubbing-shop", "yithe-tea", "yithe-boulangerie", "yithe-glacerie", "junmo-liuxiang", "beilin-cultural"]);
   assert.equal(directory.projects.filter(project => project.category === "residential").length, 6);
   for (const project of directory.projects) {
     assert.ok(project.title.zh && project.title.en, `${project.id} has both titles`);
@@ -95,7 +95,7 @@ test("production build includes project content and custom domain", async () => 
   await access("dist/assets/about/chen-wei.jpg");
   assert.ok(html.includes("hero-home"));
   assert.ok(html.includes("/assets/home/nongfengzhai-hero.jpg"));
-  assert.equal(JSON.parse(await readFile("dist/content/projects.json", "utf8" )).projects.length, 9);
+  assert.equal(JSON.parse(await readFile("dist/content/projects.json", "utf8" )).projects.length, 14);
   assert.equal(JSON.parse(await readFile("dist/content/products.json", "utf8")).products.length, 14);
   assert.equal((await readFile("dist/CNAME", "utf8")).trim(), "www.tantatemps.com");
 });
