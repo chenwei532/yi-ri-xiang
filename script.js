@@ -149,7 +149,7 @@ document.querySelectorAll("#mobile a").forEach(link => link.addEventListener("cl
 window.addEventListener("hashchange", renderRoute);
 setLang();
 
-fetch("/content/projects.json?v=feng-final-20261229").then(response => {
+fetch("/content/projects.json?v=tangefang-20261230").then(response => {
   if (!response.ok) throw new Error("Project content unavailable");
   return response.json();
 }).then(data => {
