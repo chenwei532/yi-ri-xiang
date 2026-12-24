@@ -56,7 +56,8 @@
   },
   {
     "id": "interior",
-    "name": "Interior + Design"
+    "name": "Interior + Design",
+    "image": "/assets/recognition/interior.svg"
   },
   {
     "id": "visual",
@@ -70,11 +71,13 @@
   },
   {
     "id": "ein",
-    "name": "EIN Presswire"
+    "name": "EIN Presswire",
+    "image": "/assets/recognition/ein.svg"
   },
   {
     "id": "neo",
-    "name": "NEO2"
+    "name": "NEO2",
+    "image": "/assets/recognition/neo.svg"
   },
   {
     "id": "if",
@@ -88,5 +91,15 @@
   {
     "id": "alist",
     "name": "家具廊 A-List"
+  },
+  {
+    "id": "cda",
+    "name": "CDA · Créateurs Select",
+    "image": "/assets/recognition/cda.png"
+  },
+  {
+    "id": "elledeco",
+    "name": "ELLE Decoration Vietnam",
+    "image": "/assets/recognition/elledeco.svg"
   }
 ]
