@@ -77,8 +77,10 @@ function aboutPage() {
   const portrait = profile.portrait || "/assets/about/chen-wei.jpg";
   const publications = (profile.publications || []).map(item => `<li>${escapeHTML(t(item))}</li>`).join("");
   const recognition = (profile.recognition || []).map(item => `<li>${escapeHTML(t(item))}</li>`).join("");
-  const logos = recognitionLogos.map(item => `<div class="recognition-mark"><div class="recognition-mark-image">${item.image ? `<img src="${escapeHTML(item.image)}" alt="" loading="lazy">` : `<span>${escapeHTML(item.name)}</span>`}</div><span>${escapeHTML(item.name)}</span></div>`).join("");
-  return `<article class="about-detail-page"><div class="route-kicker"><a href="#top">${copy[lang].backHome}</a><span>/</span><span>${copy[lang].about}</span></div><div class="about-profile about-layout"><img class="about-layout-art" src="/assets/about/chen-wei-layout.png" alt="" aria-hidden="true"><div class="about-profile-copy"><img class="about-logo-image" src="/assets/studio-logo.png" alt="一日向 TANT A TEMPS DESIGN"><h1>${titleMarkup(profile.name || { zh: "陈伟", en: "Wei Chen" })}</h1><p class="about-role">${escapeHTML(t(profile.role))}</p><p class="about-bio">${escapeHTML(t(profile.bio))}</p><p class="about-bio">${escapeHTML(t(profile.practice))}</p><a class="about-contact-link" href="#contact">${copy[lang].sayHi}</a></div></div><section class="recognition-section"><h2>${lang === "zh" ? "刊物报道与获奖" : "Publications & recognition"}</h2><div class="recognition-marks">${logos}</div></section><div class="about-details-grid"><section><small>${copy[lang].aboutPublications}</small><ul>${publications}</ul></section><section><small>${copy[lang].aboutRecognition}</small><ul>${recognition}</ul></section></div></article>`;
+  const media = recognitionLogos.filter(item => !["if", "ad100", "alist"].includes(item.id));
+  const logos = media.map(item => `<div class="recognition-mark"><div class="recognition-mark-image">${item.image ? `<img src="${escapeHTML(item.image)}" alt="${escapeHTML(item.name)}" loading="lazy">` : `<span>${escapeHTML(item.name)}</span>`}</div></div>`).join("");
+  const mediaNames = media.map(item => `<li>${escapeHTML(item.name)}</li>`).join("");
+  return `<article class="about-detail-page"><div class="route-kicker"><a href="#top">${copy[lang].backHome}</a><span>/</span><span>${copy[lang].about}</span></div><div class="about-profile about-layout"><img class="about-layout-art" src="/assets/about/chen-wei-layout.png" alt="" aria-hidden="true"><div class="about-profile-copy"><img class="about-logo-image" src="/assets/studio-logo.png" alt="一日向 TANT A TEMPS DESIGN"><h1>${titleMarkup(profile.name || { zh: "陈伟", en: "Wei Chen" })}</h1><p class="about-role">${escapeHTML(t(profile.role))}</p><p class="about-bio">${escapeHTML(t(profile.bio))}</p><p class="about-bio">${escapeHTML(t(profile.practice))}</p><a class="about-contact-link" href="#contact">${copy[lang].sayHi}</a></div></div><section class="recognition-section"><h2>${copy[lang].aboutPublications}</h2><div class="recognition-marks">${logos}</div><ul class="media-names">${mediaNames}</ul><section class="recognition-awards"><h2>${copy[lang].aboutRecognition}</h2><ul>${recognition}</ul></section></section></article>`;
 }
 function projectPage(category, id) {
   const item = projectList.find(project => project.id === id && project.category === category);
@@ -151,7 +153,7 @@ document.querySelectorAll("#mobile a").forEach(link => link.addEventListener("cl
 window.addEventListener("hashchange", renderRoute);
 setLang();
 
-fetch("/content/projects.json?v=logos-20261224").then(response => {
+fetch("/content/projects.json?v=media-layout-20261224").then(response => {
   if (!response.ok) throw new Error("Project content unavailable");
   return response.json();
 }).then(data => {
