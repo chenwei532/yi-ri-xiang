@@ -1,0 +1,97 @@
+[
+  {
+    "id": "frame",
+    "name": "FRAME",
+    "image": "/assets/recognition/frame.png"
+  },
+  {
+    "id": "daily",
+    "name": "People’s Daily",
+    "image": "/assets/recognition/daily.png"
+  },
+  {
+    "id": "designhome",
+    "name": "DESIGNHome",
+    "image": "/assets/recognition/designhome.png"
+  },
+  {
+    "id": "youth",
+    "name": "Xi’an Youth Designer Club",
+    "image": "/assets/recognition/youth.png"
+  },
+  {
+    "id": "ook",
+    "name": "见筑",
+    "image": "/assets/recognition/ook.png"
+  },
+  {
+    "id": "ad",
+    "name": "安邸 AD",
+    "image": "/assets/recognition/ad.png"
+  },
+  {
+    "id": "youtharch",
+    "name": "青年建筑",
+    "image": "/assets/recognition/youtharch.png"
+  },
+  {
+    "id": "dezeen",
+    "name": "Dezeen",
+    "image": "/assets/recognition/dezeen.png"
+  },
+  {
+    "id": "uniqlo",
+    "name": "Uniqlo",
+    "image": "/assets/recognition/uniqlo.png"
+  },
+  {
+    "id": "elle",
+    "name": "家居廊",
+    "image": "/assets/recognition/elle.png"
+  },
+  {
+    "id": "hearst",
+    "name": "Hearst China",
+    "image": "/assets/recognition/hearst.png"
+  },
+  {
+    "id": "architonic",
+    "name": "Architonic",
+    "image": "/assets/recognition/architonic.png"
+  },
+  {
+    "id": "interior",
+    "name": "Interior + Design"
+  },
+  {
+    "id": "visual",
+    "name": "Visual Atelier 8",
+    "image": "/assets/recognition/visual.png"
+  },
+  {
+    "id": "earchitect",
+    "name": "e-architect",
+    "image": "/assets/recognition/earchitect.png"
+  },
+  {
+    "id": "ein",
+    "name": "EIN Presswire"
+  },
+  {
+    "id": "neo",
+    "name": "NEO2"
+  },
+  {
+    "id": "if",
+    "name": "iF Design Award",
+    "image": "/assets/recognition/if.png"
+  },
+  {
+    "id": "ad100",
+    "name": "AD100 Young"
+  },
+  {
+    "id": "alist",
+    "name": "家具廊 A-List"
+  }
+]

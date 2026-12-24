@@ -17,6 +17,7 @@ let lang = localStorage.getItem("tt-lang") || "zh";
 let projectList = [];
 let productList = [];
 let aboutProfile = null;
+let recognitionLogos = [];
 let pressEntries = [];
 const homeMain = document.querySelector("#top");
 const routeMain = document.querySelector("#projectRoute");
@@ -54,7 +55,7 @@ function renderHomeCards() {
 function categoryPage(category) {
   const items = projectList.filter(item => item.category === category);
   if (!items.length) return `<section class="directory-page"><a class="route-back" href="#projects">${copy[lang].backProjects}</a><p>${copy[lang].notFound}</p></section>`;
-  const cards = items.map((item, index) => `<a class="directory-card ${index % 3 === 1 ? "directory-card-offset" : ""}" href="${projectURL(item)}"><img src="${escapeHTML(item.cover || item.images[0])}" alt="${escapeHTML(t(item.title))}" loading="lazy"><div class="directory-card-meta"><small>${escapeHTML(t(item.subtitle))}</small><span>${escapeHTML(t(item.location))}${item.year ? ` · ${escapeHTML(item.year)}` : ""}</span></div><h2>${titleMarkup(item.title)}</h2><span class="card-arrow">↗</span></a>`).join("");
+  const cards = items.map((item, index) => `<a class="directory-card ${index % 3 === 1 ? "directory-card-offset" : ""}" href="${projectURL(item)}">${item.cover || item.images[0] ? `<img src="${escapeHTML(item.cover || item.images[0])}" alt="${escapeHTML(t(item.title))}" loading="lazy">` : `<div class="project-image-placeholder" aria-hidden="true">${escapeHTML(t(item.title))}</div>`}<div class="directory-card-meta"><small>${escapeHTML(t(item.subtitle))}</small><span>${escapeHTML(t(item.location))}${item.year ? ` · ${escapeHTML(item.year)}` : ""}</span></div><h2>${titleMarkup(item.title)}</h2><span class="card-arrow">↗</span></a>`).join("");
   return `<section class="directory-page"><div class="route-kicker"><a href="#projects">${copy[lang].projects}</a><span>/</span><span>${copy[lang][category]}</span></div><div class="directory-intro"><small>${copy[lang].categoryNote} / ${items.length.toString().padStart(2, "0")}</small><h1>${copy[lang][category]}</h1><p>${copy[lang].categoryIntro[category]}</p></div><div class="directory-grid">${cards}</div><a class="route-back route-back-bottom" href="#projects">← ${copy[lang].backProjects}</a></section>`;
 }
 function productURL(item) { return `#products/${item.category}/${encodeURIComponent(item.id)}`; }
@@ -69,21 +70,22 @@ function productPage(category, id) {
   if (!item) return `<section class="directory-page"><a class="route-back" href="#products/${category}">${copy[lang][category]}</a><p>${copy[lang].notFound}</p></section>`;
   const gallery = item.images.slice(1).map((src, index) => `<figure class="detail-image ${index === 0 ? "detail-image-featured" : ""}"><img src="${escapeHTML(src)}" alt="${escapeHTML(t(item.title))} — ${index + 2}" loading="${index < 2 ? "eager" : "lazy"}"></figure>`).join("");
   const year = item.year ? `<dl><div><dt>${copy[lang].productYear}</dt><dd>${escapeHTML(item.year)}</dd></div></dl>` : "";
-  return `<article class="project-page product-page"><div class="route-kicker"><a href="#products">${copy[lang].products}</a><span>/</span><a href="#products/${category}">${copy[lang][category]}</a><span>/</span><span>${titleMarkup(item.title)}</span></div><div class="project-heading"><div><small>${escapeHTML(t(item.subtitle))}</small><h1>${titleMarkup(item.title)}</h1></div></div><div class="project-lead"><img src="${escapeHTML(item.images[0])}" alt="${escapeHTML(t(item.title))}" fetchpriority="high"><div class="project-summary"><p>${escapeHTML(t(item.description))}</p>${year}</div></div>${gallery ? `<div class="project-gallery">${gallery}</div>` : ""}<div class="project-footer"><div><small>${copy[lang][category]}</small></div><a class="route-back" href="#products/${category}">← ${copy[lang].previous} ${copy[lang][category]}</a></div></article>`;
+  return `<article class="project-page product-page"><div class="route-kicker"><a href="#products">${copy[lang].products}</a><span>/</span><a href="#products/${category}">${copy[lang][category]}</a><span>/</span><span>${titleMarkup(item.title)}</span></div><div class="project-heading"><div><small>${escapeHTML(t(item.subtitle))}</small><h1>${titleMarkup(item.title)}</h1></div></div><div class="project-lead">${item.images[0] ? `<img src="${escapeHTML(item.images[0])}" alt="${escapeHTML(t(item.title))}" fetchpriority="high">` : ""}<div class="project-summary"><p>${escapeHTML(t(item.description))}</p>${year}</div></div>${gallery ? `<div class="project-gallery">${gallery}</div>` : ""}<div class="project-footer"><div><small>${copy[lang][category]}</small></div><a class="route-back" href="#products/${category}">← ${copy[lang].previous} ${copy[lang][category]}</a></div></article>`;
 }
 function aboutPage() {
   const profile = aboutProfile || {};
   const portrait = profile.portrait || "/assets/about/chen-wei.jpg";
   const publications = (profile.publications || []).map(item => `<li>${escapeHTML(t(item))}</li>`).join("");
   const recognition = (profile.recognition || []).map(item => `<li>${escapeHTML(t(item))}</li>`).join("");
-  return `<article class="about-detail-page"><div class="route-kicker"><a href="#top">${copy[lang].backHome}</a><span>/</span><span>${copy[lang].about}</span></div><div class="about-profile about-layout"><img class="about-layout-art" src="/assets/about/chen-wei-layout.png" alt="" aria-hidden="true"><div class="about-profile-copy"><img class="about-logo-image" src="/assets/studio-logo.png" alt="一日向 TANT A TEMPS DESIGN"><h1>${titleMarkup(profile.name || { zh: "陈伟", en: "Wei Chen" })}</h1><p class="about-role">${escapeHTML(t(profile.role))}</p><p class="about-bio">${escapeHTML(t(profile.bio))}</p><p class="about-bio">${escapeHTML(t(profile.practice))}</p><a class="about-contact-link" href="#contact">${copy[lang].sayHi}</a></div></div><div class="about-details-grid"><section><small>${copy[lang].aboutPublications}</small><ul>${publications}</ul></section><section><small>${copy[lang].aboutRecognition}</small><ul>${recognition}</ul></section></div></article>`;
+  const logos = recognitionLogos.map(item => `<div class="recognition-mark"><div class="recognition-mark-image">${item.image ? `<img src="${escapeHTML(item.image)}" alt="" loading="lazy">` : `<span>${escapeHTML(item.name)}</span>`}</div><span>${escapeHTML(item.name)}</span></div>`).join("");
+  return `<article class="about-detail-page"><div class="route-kicker"><a href="#top">${copy[lang].backHome}</a><span>/</span><span>${copy[lang].about}</span></div><div class="about-profile about-layout"><img class="about-layout-art" src="/assets/about/chen-wei-layout.png" alt="" aria-hidden="true"><div class="about-profile-copy"><img class="about-logo-image" src="/assets/studio-logo.png" alt="一日向 TANT A TEMPS DESIGN"><h1>${titleMarkup(profile.name || { zh: "陈伟", en: "Wei Chen" })}</h1><p class="about-role">${escapeHTML(t(profile.role))}</p><p class="about-bio">${escapeHTML(t(profile.bio))}</p><p class="about-bio">${escapeHTML(t(profile.practice))}</p><a class="about-contact-link" href="#contact">${copy[lang].sayHi}</a></div></div><section class="recognition-section"><h2>${lang === "zh" ? "刊物报道与获奖" : "Publications & recognition"}</h2><div class="recognition-marks">${logos}</div></section><div class="about-details-grid"><section><small>${copy[lang].aboutPublications}</small><ul>${publications}</ul></section><section><small>${copy[lang].aboutRecognition}</small><ul>${recognition}</ul></section></div></article>`;
 }
 function projectPage(category, id) {
   const item = projectList.find(project => project.id === id && project.category === category);
   if (!item) return `<section class="directory-page"><a class="route-back" href="#projects/${category}">${copy[lang][category]}</a><p>${copy[lang].notFound}</p></section>`;
   const gallery = item.images.slice(1).map((src, index) => `<figure class="detail-image ${index === 0 ? "detail-image-featured" : ""}"><img src="${escapeHTML(src)}" alt="${escapeHTML(t(item.title))} — ${index + 2}" loading="${index < 2 ? "eager" : "lazy"}"></figure>`).join("");
   const credits = item.credits.map(credit => `<li>${escapeHTML(credit)}</li>`).join("");
-  return `<article class="project-page"><div class="route-kicker"><a href="#projects">${copy[lang].projects}</a><span>/</span><a href="#projects/${category}">${copy[lang][category]}</a><span>/</span><span>${titleMarkup(item.title)}</span></div><div class="project-heading"><div><small>${escapeHTML(t(item.subtitle))}</small><h1>${titleMarkup(item.title)}</h1></div></div><div class="project-lead"><img src="${escapeHTML(item.images[0])}" alt="${escapeHTML(t(item.title))}" fetchpriority="high"><div class="project-summary"><p>${escapeHTML(t(item.description))}</p><dl><div><dt>${copy[lang].location}</dt><dd>${escapeHTML(t(item.location))}</dd></div><div><dt>${copy[lang].year}</dt><dd>${escapeHTML(item.year || "—")}</dd></div><div><dt>${copy[lang].area}</dt><dd>${escapeHTML(t(item.area))}</dd></div></dl></div></div><div class="project-gallery">${gallery}</div><div class="project-footer"><div><small>${copy[lang].credits}</small><ul>${credits}</ul></div><a class="route-back" href="#projects/${category}">← ${copy[lang].previous} ${copy[lang][category]}</a></div></article>`;
+  return `<article class="project-page"><div class="route-kicker"><a href="#projects">${copy[lang].projects}</a><span>/</span><a href="#projects/${category}">${copy[lang][category]}</a><span>/</span><span>${titleMarkup(item.title)}</span></div><div class="project-heading"><div><small>${escapeHTML(t(item.subtitle))}</small><h1>${titleMarkup(item.title)}</h1></div></div><div class="project-lead"><img src="${escapeHTML(item.images[0])}" alt="${escapeHTML(t(item.title))}" fetchpriority="high"><div class="project-summary"><p>${escapeHTML(t(item.description))}</p><dl><div><dt>${copy[lang].location}</dt><dd>${escapeHTML(t(item.location))}</dd></div><div><dt>${copy[lang].year}</dt><dd>${escapeHTML(item.year || "—")}</dd></div><div><dt>${copy[lang].area}</dt><dd>${escapeHTML(t(item.area))}</dd></div></dl></div></div>${gallery ? `<div class="project-gallery">${gallery}</div>` : ""}<div class="project-footer"><div><small>${copy[lang].credits}</small><ul>${credits}</ul></div><a class="route-back" href="#projects/${category}">← ${copy[lang].previous} ${copy[lang][category]}</a></div></article>`;
 }
 
 function pressPage(id) {
@@ -149,7 +151,7 @@ document.querySelectorAll("#mobile a").forEach(link => link.addEventListener("cl
 window.addEventListener("hashchange", renderRoute);
 setLang();
 
-fetch("/content/projects.json?v=commercial-additions-20261231").then(response => {
+fetch("/content/projects.json?v=logos-20261224").then(response => {
   if (!response.ok) throw new Error("Project content unavailable");
   return response.json();
 }).then(data => {
@@ -184,3 +186,5 @@ fetch("/content/press.json?v=clean-press-20261231").then(response => response.js
   pressEntries = Array.isArray(data.entries) ? data.entries : [];
   if (location.hash.startsWith("#press")) renderRoute();
 }).catch(() => {});
+
+fetch("/content/recognition.json?v=logos-20261224").then(r => r.json()).then(data => { recognitionLogos = data; if (location.hash === "#about") renderRoute(); }).catch(() => {});

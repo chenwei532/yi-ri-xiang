@@ -430,17 +430,7 @@
       "credits": [
         "Design · TANT A TEMPS DESIGN / 一日向空间设计"
       ],
-      "images": [
-        "/assets/projects/yithe-tea/01.jpg",
-        "/assets/projects/yithe-tea/02.jpg",
-        "/assets/projects/yithe-tea/03.jpg",
-        "/assets/projects/yithe-tea/04.jpg",
-        "/assets/projects/yithe-tea/05.jpg",
-        "/assets/projects/yithe-tea/06.jpg",
-        "/assets/projects/yithe-tea/07.jpg",
-        "/assets/projects/yithe-tea/08.jpg",
-        "/assets/projects/yithe-tea/09.jpg"
-      ]
+      "images": []
     },
     {
       "id": "yithe-boulangerie",
@@ -470,18 +460,8 @@
         "Design · TANT A TEMPS DESIGN / 一日向空间设计"
       ],
       "images": [
-        "/assets/projects/yithe-boulangerie/01.jpg",
-        "/assets/projects/yithe-boulangerie/02.jpg",
-        "/assets/projects/yithe-boulangerie/03.jpg",
-        "/assets/projects/yithe-boulangerie/04.jpg",
-        "/assets/projects/yithe-boulangerie/05.jpg",
-        "/assets/projects/yithe-boulangerie/06.jpg",
         "/assets/projects/yithe-boulangerie/07.jpg",
-        "/assets/projects/yithe-boulangerie/08.jpg",
-        "/assets/projects/yithe-boulangerie/09.jpg",
-        "/assets/projects/yithe-boulangerie/10.jpg",
-        "/assets/projects/yithe-boulangerie/11.jpg",
-        "/assets/projects/yithe-boulangerie/12.jpg"
+        "/assets/projects/yithe-boulangerie/08.jpg"
       ]
     },
     {
@@ -514,12 +494,8 @@
       "images": [
         "/assets/projects/yithe-glacerie/01.jpg",
         "/assets/projects/yithe-glacerie/02.jpg",
-        "/assets/projects/yithe-glacerie/03.jpg",
         "/assets/projects/yithe-glacerie/04.jpg",
-        "/assets/projects/yithe-glacerie/05.jpg",
-        "/assets/projects/yithe-glacerie/06.jpg",
-        "/assets/projects/yithe-glacerie/07.jpg",
-        "/assets/projects/yithe-glacerie/08.jpg"
+        "/assets/projects/yithe-glacerie/07.jpg"
       ]
     },
     {
