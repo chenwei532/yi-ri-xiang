@@ -50,11 +50,6 @@
     "image": "/assets/recognition/elle.png"
   },
   {
-    "id": "hearst",
-    "name": "Hearst China",
-    "image": "/assets/recognition/hearst.png"
-  },
-  {
     "id": "architonic",
     "name": "Architonic",
     "image": "/assets/recognition/architonic.png"
