@@ -20,6 +20,7 @@ jobs:
           node-version: 20
       - run: npm install
       - run: npm run build
+      - run: npm test
       - name: Build TinaCMS editor when credentials are configured
         env:
           TINA_PUBLIC_CLIENT_ID: ${{ secrets.TINA_PUBLIC_CLIENT_ID }}
