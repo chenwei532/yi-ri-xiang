@@ -26,7 +26,7 @@ test("Behance projects are assigned to the requested categories", () => {
     assert.ok(project.title.zh && project.title.en, `${project.id} has both titles`);
     assert.ok(project.description.zh && project.description.en, `${project.id} has bilingual detail copy`);
     assert.equal(Object.hasOwn(project, "source"), false, `${project.id} has no Behance source link`);
-    assert.ok(project.images.length > 0, `${project.id} has images`);
+    assert.ok(project.images.length > 0 || project.id === "yithe-tea", `${project.id} has images or the intentionally image-free YITHE Tea page`);
     assert.ok(project.images.every(image => image.includes("behance.net/") || image.startsWith("/assets/projects/")), `${project.id} images have a supported source`);
   }
 });

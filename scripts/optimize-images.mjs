@@ -16,11 +16,11 @@ await mkdir("dist/assets/optimized", { recursive: true });
 
 async function optimize(input, key, stem) {
   const base = "/assets/optimized/" + stem;
-  const full = await sharp(input).rotate().resize({width:1920,height:1920,fit:"inside",withoutEnlargement:true}).webp({quality:78}).toBuffer();
-  const small = await sharp(input).rotate().resize({width:800,height:800,fit:"inside",withoutEnlargement:true}).webp({quality:74}).toBuffer();
-  await Promise.all([writeFile("dist"+base+".webp",full),writeFile("dist"+base+"-800.webp",small)]);
+  const full = await sharp(input).rotate().resize({width:1920,height:1920,fit:"inside",withoutEnlargement:true}).webp({quality:78}).toBuffer({resolveWithObject:true});
+  const small = await sharp(input).rotate().resize({width:800,height:800,fit:"inside",withoutEnlargement:true}).webp({quality:74}).toBuffer({resolveWithObject:true});
+  await Promise.all([writeFile("dist"+base+".webp",full.data),writeFile("dist"+base+"-800.webp",small.data)]);
   replacements.set(key,base+".webp");
-  responsive[base+".webp"]=base+"-800.webp";
+  responsive[base+".webp"]={small:base+"-800.webp",smallWidth:small.info.width,fullWidth:full.info.width};
 }
 for (const f of files.filter(f => /^dist\/assets\/.*\.(jpe?g|png|webp)$/i.test(f))) {
   if (f.includes("/recognition/") || f.includes("logo")) continue;
@@ -43,14 +43,20 @@ const ordered=[...replacements].sort((a,b)=>b[0].length-a[0].length);
 for (const [f,original] of contents) {
   let s=original;
   for(const [from,to] of ordered) s=s.split(from).join(to);
-  if(f==="dist/index.html") {
-    const helper=`<script>
-    (()=>{const sizes=${JSON.stringify(responsive)};
-    function apply(img){if(img.tagName!=="IMG")return;const src=img.getAttribute("src");if(!src||!sizes[src])return;img.srcset=sizes[src]+" 800w, "+src+" 1920w";img.sizes=img.closest(".hero")?"100vw":"(max-width:750px) 100vw, 65vw";}
-    document.querySelectorAll("img").forEach(apply);
-    new MutationObserver(ms=>ms.forEach(m=>{if(m.type==="attributes")apply(m.target);else m.addedNodes.forEach(n=>{if(n.nodeType===1){apply(n);n.querySelectorAll("img").forEach(apply)}})})).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:["src"]});
-    })();</script>`;
-    s=s.replace("</body>",helper+"</body>");
+  if(f.endsWith(".html")) {
+    // Optimized gallery and content images remain crawlable even without JS.
+    s=s.replace(/(<meta[^>]+(?:og:image|twitter:image)" content=")(\/assets\/[^"]+)/g,"$1https://www.tantatemps.com$2");
+    s=s.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/g, (_,open,json,close) =>
+      open+json.replace(/"\/assets\/optimized\//g,'"https://www.tantatemps.com/assets/optimized/')+close);
+    s=s.replace(/<img\b[^>]*>/gi, (tag) => {
+      const src=tag.match(/\bsrc="([^"]+)"/)?.[1];
+      if(!src || !responsive[src] || /\bsrcset=/.test(tag)) return tag;
+      const sizes=src===replacements.get("/assets/home/nongfengzhai-hero.jpg") ? "100vw" : "(max-width:750px) 100vw, 65vw";
+      const {small,smallWidth,fullWidth}=responsive[src];
+      if(smallWidth>=fullWidth) return tag;
+      const attributes=' srcset="'+small+' '+smallWidth+'w, '+src+' '+fullWidth+'w" sizes="'+sizes+'"';
+      return tag.replace(/>$/,attributes+">");
+    });
   }
   await writeFile(f,s);
 }

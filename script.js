@@ -13,14 +13,14 @@ const copy = {
   }
 };
 
-let lang = localStorage.getItem("tt-lang") || "zh";
+let lang = typeof localStorage === "undefined" ? "zh" : (localStorage.getItem("tt-lang") || "zh");
 let projectList = [];
 let productList = [];
 let aboutProfile = null;
 let recognitionLogos = [];
 let pressEntries = [];
-const homeMain = document.querySelector("#top");
-const routeMain = document.querySelector("#projectRoute");
+const homeMain = typeof document === "undefined" ? null : document.querySelector("#top");
+const routeMain = typeof document === "undefined" ? null : document.querySelector("#projectRoute");
 
 function t(value) { return typeof value === "string" ? value : (value?.[lang] || value?.zh || ""); }
 function escapeHTML(value = "") { return String(value).replace(/[&<>"']/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[ch]); }
@@ -89,7 +89,7 @@ function projectPage(category, id) {
   if (!item) return `<section class="directory-page"><a class="route-back" href="#projects/${category}">${copy[lang][category]}</a><p>${copy[lang].notFound}</p></section>`;
   const gallery = item.images.slice(1).map((src, index) => `<figure class="detail-image ${index === 0 ? "detail-image-featured" : ""}"><img src="${escapeHTML(src)}" alt="${escapeHTML(t(item.title))} — ${index + 2}" loading="${index < 2 ? "eager" : "lazy"}"></figure>`).join("");
   const credits = item.credits.map(credit => `<li>${escapeHTML(credit)}</li>`).join("");
-  return `<article class="project-page"><div class="route-kicker"><a href="#projects">${copy[lang].projects}</a><span>/</span><a href="#projects/${category}">${copy[lang][category]}</a><span>/</span><span>${titleMarkup(item.title)}</span></div><div class="project-heading"><div><small>${escapeHTML(t(item.subtitle))}</small><h1>${titleMarkup(item.title)}</h1></div></div><div class="project-lead"><img src="${escapeHTML(item.images[0])}" alt="${escapeHTML(t(item.title))}" fetchpriority="high"><div class="project-summary"><p>${escapeHTML(t(item.description))}</p><dl><div><dt>${copy[lang].location}</dt><dd>${escapeHTML(t(item.location))}</dd></div><div><dt>${copy[lang].year}</dt><dd>${escapeHTML(item.year || "—")}</dd></div><div><dt>${copy[lang].area}</dt><dd>${escapeHTML(t(item.area))}</dd></div></dl></div></div>${gallery ? `<div class="project-gallery">${gallery}</div>` : ""}<div class="project-footer"><div><small>${copy[lang].credits}</small><ul>${credits}</ul></div><a class="route-back" href="#projects/${category}">← ${copy[lang].previous} ${copy[lang][category]}</a></div></article>`;
+  return `<article class="project-page"><div class="route-kicker"><a href="#projects">${copy[lang].projects}</a><span>/</span><a href="#projects/${category}">${copy[lang][category]}</a><span>/</span><span>${titleMarkup(item.title)}</span></div><div class="project-heading"><div><small>${escapeHTML(t(item.subtitle))}</small><h1>${titleMarkup(item.title)}</h1></div></div><div class="project-lead">${item.images[0] ? `<img src="${escapeHTML(item.images[0])}" alt="${escapeHTML(t(item.title))}" fetchpriority="high">` : `<div class="project-image-placeholder" aria-hidden="true">${escapeHTML(t(item.title))}</div>`}<div class="project-summary"><p>${escapeHTML(t(item.description))}</p><dl><div><dt>${copy[lang].location}</dt><dd>${escapeHTML(t(item.location))}</dd></div><div><dt>${copy[lang].year}</dt><dd>${escapeHTML(item.year || "—")}</dd></div><div><dt>${copy[lang].area}</dt><dd>${escapeHTML(t(item.area))}</dd></div></dl></div></div>${gallery ? `<div class="project-gallery">${gallery}</div>` : ""}<div class="project-footer"><div><small>${copy[lang].credits}</small><ul>${credits}</ul></div><a class="route-back" href="#projects/${category}">← ${copy[lang].previous} ${copy[lang][category]}</a></div></article>`;
 }
 
 function pressPage(id) {
@@ -144,6 +144,7 @@ function renderRoute() {
   window.scrollTo(0, 0);
 }
 
+if (typeof document !== "undefined") {
 document.querySelector("#lang").addEventListener("click", () => {
   lang = lang === "zh" ? "en" : "zh";
   localStorage.setItem("tt-lang", lang);
@@ -192,3 +193,27 @@ fetch("/content/press.json?v=clean-press-20261231").then(response => response.js
 }).catch(() => {});
 
 fetch("/content/recognition.json?v=media-check-20261224").then(r => r.json()).then(data => { recognitionLogos = data; if (location.hash === "#about") renderRoute(); }).catch(() => {});
+
+}
+
+// The production build uses the same templates as the original dynamic routes,
+// without requiring a DOM, network request or JavaScript in a visitor's browser.
+export { copy, escapeHTML };
+export function staticRoute(language, data, route) {
+  lang = language;
+  projectList = data.projects;
+  productList = data.products;
+  aboutProfile = data.about;
+  recognitionLogos = data.recognition;
+  pressEntries = data.press;
+  const [root, category, id] = route;
+  if (root === "about") return aboutPage();
+  if (root === "press") return pressPage(category);
+  if (root === "projects") return id ? projectPage(category, id) : categoryPage(category);
+  if (root === "products") return id ? productPage(category, id) : productCategoryPage(category);
+  throw new Error("Unknown static route: " + route.join("/"));
+}
+export function staticTitle(language, title) {
+  lang = language;
+  return titleMarkup(title);
+}
